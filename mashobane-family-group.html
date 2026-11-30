@@ -7,12 +7,14 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f4f4;color:#222}
-header{background:#0a1a2f;color:white;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header img{height:55px;width:auto;object-fit:contain}
+header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+/* LOGO - BIG, CLEAN, NO BOX, NO CIRCLE, NO SQUARE */
+header img{height:105px;width:auto;object-fit:contain;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.4))}
 nav a{color:white;text-decoration:none;margin-left:14px;font-weight:bold;font-size:14px}
 nav a:hover{color:#ffcc00}
 .hero{background:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200') center/cover;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
 .hero-inner{background:rgba(0,0,0,0.68);padding:32px 20px;border-radius:18px;max-width:780px;margin:20px}
+.hero-logo{height:130px;width:auto;object-fit:contain;margin-bottom:12px;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.5))}
 .hero h1{font-size:38px;color:#ffcc00;line-height:1.1}
 .hero h2{font-size:18px;margin-top:8px;color:white}
 .hero p{margin-top:12px;line-height:1.6}
@@ -31,7 +33,22 @@ nav a:hover{color:#ffcc00}
 .contact h2{color:#ffcc00;font-size:32px}
 .contact a{color:#ffcc00;text-decoration:none;font-weight:bold}
 footer{background:#000;color:#aaa;padding:18px;text-align:center;font-size:13px}
-@media(max-width:600px){nav a{margin-left:8px;font-size:12px}.hero h1{font-size:30px}}
+/* CHAT WIDGET */
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.3);z-index:100}
+#chatBox{position:fixed;bottom:95px;right:20px;width:320px;max-width:calc(100vw - 40px);background:white;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.3);overflow:hidden;display:none;z-index:100}
+#chatHeader{background:#0a1a2f;color:white;padding:14px;display:flex;align-items:center;gap:10px}
+#chatHeader img{height:40px;width:auto}
+#chatHeader b{font-size:15px}
+#chatHeader small{color:#ffcc00}
+#chatBody{padding:14px;height:260px;overflow-y:auto;background:#ece5dd}
+.msg{background:white;padding:10px 12px;border-radius:12px;margin-bottom:10px;font-size:14px;line-height:1.4;max-width:85%}
+.msg.me{background:#dcf8c6;margin-left:auto}
+#chatInputRow{display:flex;padding:10px;background:white;gap:8px}
+#chatInput{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px;outline:none}
+#sendBtn{background:#ffcc00;border:none;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px;background:white}
+.quick button{background:#f0f0f0;border:1px solid #ddd;padding:7px 10px;border-radius:20px;font-size:12px;cursor:pointer}
+@media(max-width:600px){nav a{margin-left:8px;font-size:12px}.hero h1{font-size:30px}header img{height:78px}.hero-logo{height:100px}}
 </style>
 </head>
 <body>
@@ -49,6 +66,8 @@ footer{background:#000;color:#aaa;padding:18px;text-align:center;font-size:13px}
 
 <section class="hero" id="home">
 <div class="hero-inner">
+<img class="hero-logo" src="mashobane-logo.jng.jpeg" alt="Mashobane Family Group">
+<br>
 <span class="badge">100% BLACK OWNED • CONSTRUCTION & CONTRACTING</span>
 <h1>MASHOBANE FAMILY GROUP</h1>
 <h2>Building Strong. Building Trust.</h2>
@@ -105,6 +124,75 @@ footer{background:#000;color:#aaa;padding:18px;text-align:center;font-size:13px}
 <footer>
 © 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.<br>Construction • Contracting • Security & Automation
 </footer>
+
+<!-- CHAT BUTTON + CHAT BOX -->
+<button id="chatBtn" onclick="toggleChat()">💬</button>
+
+<div id="chatBox">
+<div id="chatHeader">
+<img src="mashobane-logo.jng.jpeg" alt="Logo">
+<div><b>Mashobane Family Group</b><br><small>● Online - Replies fast</small></div>
+</div>
+<div id="chatBody">
+<div class="msg">Hello! 👋 Welcome to Mashobane Family Group. How can we help you today?</div>
+<div class="msg">Do you need a FREE quote for plumbing, building, electrical or gate automation?</div>
+</div>
+<div class="quick">
+<button onclick="quickAsk('I need a free quote')">I need a free quote</button>
+<button onclick="quickAsk('Plumbing')">Plumbing</button>
+<button onclick="quickAsk('Gate Automation')">Gate Automation</button>
+<button onclick="quickAsk('Building')">Building</button>
+</div>
+<div id="chatInputRow">
+<input id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter') sendMsg()">
+<button id="sendBtn" onclick="sendMsg()">Send</button>
+</div>
+<div style="text-align:center;padding:0 10px 10px;background:white">
+<a href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20quote" style="color:#25D366;font-weight:bold;text-decoration:none;font-size:13px">Continue on WhatsApp → 067 030 0602</a>
+</div>
+</div>
+
+<script>
+let opened = false;
+function toggleChat(){
+  let box = document.getElementById('chatBox');
+  opened = !opened;
+  box.style.display = opened ? 'block' : 'none';
+  if(opened){
+    setTimeout(()=>{
+      let b = document.getElementById('chatBody');
+      b.innerHTML += '<div class="msg">Tell me what you need, I will help you get a quote in minutes. 😊</div>';
+      b.scrollTop = b.scrollHeight;
+    }, 800);
+  }
+}
+function sendMsg(){
+  let input = document.getElementById('chatInput');
+  let text = input.value.trim();
+  if(!text) return;
+  let body = document.getElementById('chatBody');
+  body.innerHTML += '<div class="msg me">'+text+'</div>';
+  input.value = '';
+  body.scrollTop = body.scrollHeight;
+  setTimeout(()=>{
+    let reply = "Thank you! 🙏 A Mashobane team member will reply shortly. For a faster quote, tap 'Continue on WhatsApp' below. Do you want a free site visit?";
+    if(text.toLowerCase().includes('quote') || text.toLowerCase().includes('price') || text.toLowerCase().includes('cost')){
+      reply = "Great! For a FREE quote, please tell us your area + what you need (e.g. Plumbing in Kempton Park). Or tap WhatsApp below and we will call you back today. ✅";
+    }
+    if(text.toLowerCase().includes('plumb')) reply = "We do full plumbing - leaks, geysers, installations & repairs. Where are you located? We can come for a free site visit. 🔧";
+    if(text.toLowerCase().includes('gate') || text.toLowerCase().includes('garage') || text.toLowerCase().includes('motor')) reply = "Yes! We do Gate Automation, Gate Motors & Garage Doors. Is it a new installation or a repair? 🚪";
+    if(text.toLowerCase().includes('build') || text.toLowerCase().includes('house')) reply = "We do building, extensions & renovations. Tell us what you want to build and your area, we will arrange a free quote. 🏠";
+    body.innerHTML += '<div class="msg">'+reply+'</div>';
+    body.scrollTop = body.scrollHeight;
+  }, 900);
+}
+function quickAsk(t){
+  document.getElementById('chatInput').value = t;
+  sendMsg();
+}
+// Auto open chat after 4 seconds to make it feel alive
+setTimeout(()=>{ if(!opened) toggleChat(); }, 4000);
+</script>
 
 </body>
 </html>
