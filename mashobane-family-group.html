@@ -3,195 +3,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mashobane Family Group Pty Ltd | Construction & Contracting</title>
+<title>Mashobane Family Group (Pty) Ltd | Building Strong. Building Trust.</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f4f4;color:#222}
 header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-/* LOGO - BIG, CLEAN, NO BOX, NO CIRCLE, NO SQUARE */
-header img{height:105px;width:auto;object-fit:contain;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.4))}
-nav a{color:white;text-decoration:none;margin-left:14px;font-weight:bold;font-size:14px}
-nav a:hover{color:#ffcc00}
-.hero{background:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200') center/cover;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
-.hero-inner{background:rgba(0,0,0,0.68);padding:32px 20px;border-radius:18px;max-width:780px;margin:20px}
-.hero-logo{height:130px;width:auto;object-fit:contain;margin-bottom:12px;filter:drop-shadow(0 4px 10px rgba(0,0,0,0.5))}
-.hero h1{font-size:38px;color:#ffcc00;line-height:1.1}
-.hero h2{font-size:18px;margin-top:8px;color:white}
-.hero p{margin-top:12px;line-height:1.6}
+header img{height:90px;width:auto;object-fit:contain}
+nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
+nav a.active{color:#ffcc00}
+.hero{background:#0a1a2f;color:white;text-align:center;padding:45px 20px 35px}
+.hero img{height:115px;width:auto;object-fit:contain;margin-bottom:10px}
+.hero h1{font-size:38px;color:#ffcc00;line-height:1.2}
+.hero h1 span{color:white;font-size:22px;display:block;margin-top:5px}
+.hero p{margin-top:12px;line-height:1.6;max-width:750px;margin-left:auto;margin-right:auto}
 .btn{display:inline-block;background:#ffcc00;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
-.btn2{display:inline-block;background:white;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
-.section{padding:45px 20px;max-width:1050px;margin:auto;text-align:center}
-.section h2{font-size:32px;margin-bottom:8px}
-.section p{color:#555;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:25px}
-.card{background:white;padding:22px;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,0.08);text-align:left}
+.btn-green{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
+.btn-white{display:inline-block;background:white;color:black;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px;border:1px solid #ddd}
+.btn-outline{display:inline-block;background:transparent;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:2px solid #ffcc00}
+.section{padding:45px 20px;max-width:1100px;margin:auto;text-align:center}
+.section h2{font-size:30px;margin-bottom:8px}
+.section p.sub{color:#555;line-height:1.6;max-width:750px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px;text-align:left}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08);padding:20px}
 .card h3{margin-bottom:8px}
-.badge{display:inline-block;background:#0a1a2f;color:#ffcc00;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:10px}
-.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;margin-top:25px}
-.work img{width:100%;height:210px;object-fit:cover;border-radius:14px}
+.card p{color:#555;font-size:14px;line-height:1.6}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:10px;margin-bottom:12px;display:block}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px;margin-top:25px;text-align:left}
+.why-card{background:#f8f8f8;padding:20px;border-radius:14px;border-left:5px solid #ffcc00}
+.why-card h3{margin-bottom:8px}
+.why-card p{color:#555;font-size:14px;line-height:1.6}
+.work-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px}
+.work-preview img{width:100%;height:240px;object-fit:cover;border-radius:14px;display:block}
 .contact{background:#0a1a2f;color:white;padding:45px 20px;text-align:center}
-.contact h2{color:#ffcc00;font-size:32px}
+.contact h2{color:#ffcc00}
 .contact a{color:#ffcc00;text-decoration:none;font-weight:bold}
-footer{background:#000;color:#aaa;padding:18px;text-align:center;font-size:13px}
-/* CHAT WIDGET */
-#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.3);z-index:100}
-#chatBox{position:fixed;bottom:95px;right:20px;width:320px;max-width:calc(100vw - 40px);background:white;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.3);overflow:hidden;display:none;z-index:100}
-#chatHeader{background:#0a1a2f;color:white;padding:14px;display:flex;align-items:center;gap:10px}
-#chatHeader img{height:40px;width:auto}
-#chatHeader b{font-size:15px}
-#chatHeader small{color:#ffcc00}
-#chatBody{padding:14px;height:260px;overflow-y:auto;background:#ece5dd}
-.msg{background:white;padding:10px 12px;border-radius:12px;margin-bottom:10px;font-size:14px;line-height:1.4;max-width:85%}
-.msg.me{background:#dcf8c6;margin-left:auto}
-#chatInputRow{display:flex;padding:10px;background:white;gap:8px}
-#chatInput{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px;outline:none}
-#sendBtn{background:#ffcc00;border:none;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
-.quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px;background:white}
-.quick button{background:#f0f0f0;border:1px solid #ddd;padding:7px 10px;border-radius:20px;font-size:12px;cursor:pointer}
-@media(max-width:600px){nav a{margin-left:8px;font-size:12px}.hero h1{font-size:30px}header img{height:78px}.hero-logo{height:100px}}
+.contact-box{background:white;color:#222;max-width:600px;margin:25px auto 0;padding:25px;border-radius:14px;text-align:left}
+.contact-box label{font-weight:bold;font-size:13px}
+.contact-box input,.contact-box select,.contact-box textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:6px 0 14px;font-size:15px}
+.contact-box button{background:#25D366;color:white;border:none;padding:14px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;cursor:pointer}
+footer{background:#000;color:#aaa;padding:25px 18px;text-align:center;font-size:13px;line-height:1.7}
+footer img{height:70px;width:auto;margin-bottom:10px}
+footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
 </style>
 </head>
 <body>
 
 <header>
-<img src="mashobane-logo.jng.jpeg" alt="Mashobane Family Group Logo">
+<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
 <nav>
-<a href="#home">Home</a>
+<a href="mashobane-family-group.html" class="active">Home</a>
 <a href="#services">Services</a>
-<a href="#security">Security</a>
-<a href="#work">Our Work</a>
+<a href="work.html">Our Work</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
+<!-- HOME / HERO -->
 <section class="hero" id="home">
-<div class="hero-inner">
-<img class="hero-logo" src="mashobane-logo.jng.jpeg" alt="Mashobane Family Group">
+<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
+<br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">100% BLACK OWNED • FREE QUOTE • FREE SITE VISIT</span>
+<h1>MASHOBANE FAMILY GROUP (PTY) LTD <span>Building Strong. Building Trust.</span></h1>
+<p>One team for everything - Plumbing, Building, Luxury TV Stands & Carpentry, Steel Works, Landscaping & Electrical. Clean work, fair prices, on time.</p>
+<a class="btn" href="work.html">See Our Work →</a>
+<a class="btn-green" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20free%20quote">Get A Free Quote</a>
 <br>
-<span class="badge">100% BLACK OWNED • CONSTRUCTION & CONTRACTING</span>
-<h1>MASHOBANE FAMILY GROUP</h1>
-<h2>Building Strong. Building Trust.</h2>
-<p>A full spectrum of construction and contracting services, committed to cost-effective and efficient customer satisfaction.</p>
-<a class="btn" href="https://wa.me/27670300602">WhatsApp 067 030 0602</a>
-<a class="btn2" href="#services">View Services</a>
-</div>
+<a class="btn-outline" href="#contact">Contact Us</a>
 </section>
 
-<section class="section" id="services">
-<h2>Our Services</h2>
-<p>Professional work, on time, with quality materials.</p>
+<!-- SERVICES -->
+<section class="section" id="services" style="background:white">
+<h2>Services We Offer</h2>
+<p class="sub">Professional work for your home or business. Tap a service to ask for a quote.</p>
 <div class="grid">
-<div class="card"><h3>🔧 Plumbing</h3><p>Installations, repairs, leaks, geysers and full plumbing works.</p></div>
-<div class="card"><h3>🏗️ Construction Management</h3><p>We manage your project from start to finish.</p></div>
-<div class="card"><h3>🏠 Building Management</h3><p>New buildings, extensions and building maintenance.</p></div>
-<div class="card"><h3>🪵 Carpentry</h3><p>Doors, kitchens, ceilings, cupboards and woodwork.</p></div>
-<div class="card"><h3>⚡ Electrical Works</h3><p>Wiring, DB boards, lights, plugs and fault finding.</p></div>
-<div class="card"><h3>🚚 Supply & Delivery</h3><p>Building materials supplied and delivered to site.</p></div>
-<div class="card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports and steel structures.</p></div>
+<div class="card"><h3>🔧 Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance. Neat, tested and guaranteed.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing">Get Plumbing Quote →</a></div>
+<div class="card"><h3>🏗️ Building & Construction</h3><p>Houses, extensions, renovations. From foundation to finishing - we build it strong.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building">Get Building Quote →</a></div>
+<div class="card"><h3>🪵 Luxury TV Stands & Carpentry</h3><p>Custom luxury TV stands, kitchens, cupboards & built-ins. Premium finish.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">Get Carpentry Quote →</a></div>
+<div class="card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports & steel structures. Strong, secure and beautiful.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">Get Steel Quote →</a></div>
+<div class="card"><h3>🌿 Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living spaces you will love.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">Get Landscaping Quote →</a></div>
+<div class="card"><h3>⚡ Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding. Safe and compliant.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical">Get Electrical Quote →</a></div>
 </div>
 </section>
 
-<section class="section" id="security" style="background:white">
-<h2>Security & Automation Division</h2>
-<p>Keep your home and business safe and automatic.</p>
-<div class="grid">
-<div class="card"><h3>🚪 Gate Automation</h3><p>Automatic sliding and swing gates.</p></div>
-<div class="card"><h3>⚙️ Gate & Garage Motors</h3><p>Motor installation, repairs and servicing.</p></div>
-<div class="card"><h3>🏠 Garage Doors</h3><p>New garage doors and repairs.</p></div>
-<div class="card"><h3>📱 Remote Controls</h3><p>Remotes, receivers and access control.</p></div>
-</div>
-</section>
-
+<!-- OUR WORK PREVIEW - LINKS TO PAGE 2 -->
 <section class="section" id="work">
 <h2>Our Work</h2>
-<p>Real work. Real quality. Every project finished with pride.</p>
-<div class="work">
-<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" alt="Building">
-<img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800" alt="Construction">
-<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800" alt="Site">
+<p class="sub">Real work. Real results. Tap below to see the full gallery.</p>
+<div class="work-preview">
+<img src="mashobane-work3.pgn.jpeg">
+<img src="mashobane-work5.pgn.jpeg">
+<img src="landscaping-1.jpeg">
+<img src="mashobane-work7.pgn.jpeg">
+</div>
+<br>
+<a class="btn" href="work.html">View Full Gallery →</a>
+<a class="btn-green" href="https://wa.me/27670300602?text=Hi%2C%20I%20saw%20your%20work%20and%20I%20want%20the%20same">I Want This Work</a>
+</section>
+
+<!-- WHY US -->
+<section class="section" style="background:white">
+<h2>Why Us</h2>
+<p class="sub">Why clients trust us and call us back again.</p>
+<div class="why-grid">
+<div class="why-card"><h3>✅ 100% Black Owned</h3><p>Proudly South African, proudly black-owned.</p></div>
+<div class="why-card"><h3>✅ Free Site Visit & Free Quote</h3><p>We come to you, we quote fairly. No hidden costs.</p></div>
+<div class="why-card"><h3>✅ One Team For Everything</h3><p>Plumbing, building, carpentry, steel & landscaping.</p></div>
+<div class="why-card"><h3>✅ Clean, Neat & On Time</h3><p>We respect your home. We clean up, we finish what we start.</p></div>
 </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
 <h2>Get A Free Quote Today</h2>
-<p style="margin-top:12px">Call / WhatsApp us now for a free site visit.</p>
+<p style="margin-top:12px">Tell us what you need. We will call you back.</p>
 <p style="margin-top:18px;font-size:22px"><b>Phone / WhatsApp:</b> <a href="tel:0670300602">067 030 0602</a></p>
-<p style="margin-top:10px">Email: info@mashobanefamily.co.za</p>
+<p style="margin-top:8px">Email: info@mashobanefamily.co.za</p>
+
+<div class="contact-box">
+<label>Your Name</label>
+<input id="name" placeholder="e.g. Thabo">
+<label>What do you need?</label>
+<select id="service">
+<option>Plumbing</option>
+<option>Building & Construction</option>
+<option>Luxury TV Stand / Carpentry</option>
+<option>Steel Works</option>
+<option>Landscaping</option>
+<option>Electrical</option>
+<option>Other</option>
+</select>
+<label>Your Message</label>
+<textarea id="msg" rows="3" placeholder="Tell us what you need..."></textarea>
+<button onclick="sendWhatsApp()">Send on WhatsApp</button>
+<p style="font-size:12px;color:#777;text-align:center;margin-top:10px">This opens WhatsApp with your message ready to send.</p>
+</div>
 <br>
-<a class="btn" href="https://wa.me/27670300602">WhatsApp Now</a>
+<a class="btn" href="work.html">See Our Work →</a>
 </section>
 
 <footer>
-© 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.<br>Construction • Contracting • Security & Automation
+<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo"><br>
+<b style="color:white">MASHOBANE FAMILY GROUP (PTY) LTD</b><br>
+Building Strong. Building Trust.<br>
+100% Black Owned • Construction • Contracting • Landscaping<br><br>
+<a href="mashobane-family-group.html">Home</a> | <a href="#services">Services</a> | <a href="work.html">Our Work</a> | <a href="#contact">Contact</a><br><br>
+Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
+© 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.
 </footer>
 
-<!-- CHAT BUTTON + CHAT BOX -->
-<button id="chatBtn" onclick="toggleChat()">💬</button>
-
-<div id="chatBox">
-<div id="chatHeader">
-<img src="mashobane-logo.jng.jpeg" alt="Logo">
-<div><b>Mashobane Family Group</b><br><small>● Online - Replies fast</small></div>
-</div>
-<div id="chatBody">
-<div class="msg">Hello! 👋 Welcome to Mashobane Family Group. How can we help you today?</div>
-<div class="msg">Do you need a FREE quote for plumbing, building, electrical or gate automation?</div>
-</div>
-<div class="quick">
-<button onclick="quickAsk('I need a free quote')">I need a free quote</button>
-<button onclick="quickAsk('Plumbing')">Plumbing</button>
-<button onclick="quickAsk('Gate Automation')">Gate Automation</button>
-<button onclick="quickAsk('Building')">Building</button>
-</div>
-<div id="chatInputRow">
-<input id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter') sendMsg()">
-<button id="sendBtn" onclick="sendMsg()">Send</button>
-</div>
-<div style="text-align:center;padding:0 10px 10px;background:white">
-<a href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20quote" style="color:#25D366;font-weight:bold;text-decoration:none;font-size:13px">Continue on WhatsApp → 067 030 0602</a>
-</div>
-</div>
+<button id="chatBtn" onclick="window.location.href='https://wa.me/27670300602'">💬</button>
 
 <script>
-let opened = false;
-function toggleChat(){
-  let box = document.getElementById('chatBox');
-  opened = !opened;
-  box.style.display = opened ? 'block' : 'none';
-  if(opened){
-    setTimeout(()=>{
-      let b = document.getElementById('chatBody');
-      b.innerHTML += '<div class="msg">Tell me what you need, I will help you get a quote in minutes. 😊</div>';
-      b.scrollTop = b.scrollHeight;
-    }, 800);
-  }
+function sendWhatsApp(){
+  var name = document.getElementById('name').value || 'Hi';
+  var service = document.getElementById('service').value;
+  var msg = document.getElementById('msg').value || '';
+  var text = "Hi Mashobane, my name is " + name + ". I need: " + service + ". " + msg;
+  window.open("https://wa.me/27670300602?text=" + encodeURIComponent(text), "_blank");
 }
-function sendMsg(){
-  let input = document.getElementById('chatInput');
-  let text = input.value.trim();
-  if(!text) return;
-  let body = document.getElementById('chatBody');
-  body.innerHTML += '<div class="msg me">'+text+'</div>';
-  input.value = '';
-  body.scrollTop = body.scrollHeight;
-  setTimeout(()=>{
-    let reply = "Thank you! 🙏 A Mashobane team member will reply shortly. For a faster quote, tap 'Continue on WhatsApp' below. Do you want a free site visit?";
-    if(text.toLowerCase().includes('quote') || text.toLowerCase().includes('price') || text.toLowerCase().includes('cost')){
-      reply = "Great! For a FREE quote, please tell us your area + what you need (e.g. Plumbing in Kempton Park). Or tap WhatsApp below and we will call you back today. ✅";
-    }
-    if(text.toLowerCase().includes('plumb')) reply = "We do full plumbing - leaks, geysers, installations & repairs. Where are you located? We can come for a free site visit. 🔧";
-    if(text.toLowerCase().includes('gate') || text.toLowerCase().includes('garage') || text.toLowerCase().includes('motor')) reply = "Yes! We do Gate Automation, Gate Motors & Garage Doors. Is it a new installation or a repair? 🚪";
-    if(text.toLowerCase().includes('build') || text.toLowerCase().includes('house')) reply = "We do building, extensions & renovations. Tell us what you want to build and your area, we will arrange a free quote. 🏠";
-    body.innerHTML += '<div class="msg">'+reply+'</div>';
-    body.scrollTop = body.scrollHeight;
-  }, 900);
-}
-function quickAsk(t){
-  document.getElementById('chatInput').value = t;
-  sendMsg();
-}
-// Auto open chat after 4 seconds to make it feel alive
-setTimeout(()=>{ if(!opened) toggleChat(); }, 4000);
 </script>
 
 </body>
