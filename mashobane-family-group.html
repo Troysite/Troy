@@ -11,14 +11,16 @@ header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-con
 header img{height:90px;width:auto;object-fit:contain}
 nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
 nav a.active{color:#ffcc00}
-.hero{
-background:linear-gradient(rgba(10,26,47,0.70), rgba(10,26,47,0.70)), url("landscaping-1.jpeg");
-background-size:cover;background-position:center;background-repeat:no-repeat;
-color:white;text-align:center;padding:45px 20px 35px}
-.hero img{height:115px;width:auto;object-fit:contain;margin-bottom:10px}
+
+/* HERO - FULL PICTURE, FADED */
+.hero{position:relative;overflow:hidden;background:#0a1a2f;color:white;text-align:center;padding:45px 20px 35px}
+.hero-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;object-position:center;opacity:0.45;z-index:0}
+.hero-content{position:relative;z-index:1}
+.hero img.logo{height:115px;width:auto;object-fit:contain;margin-bottom:10px}
 .hero h1{font-size:38px;color:#ffcc00;line-height:1.2}
 .hero h1 span{color:white;font-size:22px;display:block;margin-top:5px}
 .hero p{margin-top:12px;line-height:1.6;max-width:750px;margin-left:auto;margin-right:auto}
+
 .btn{display:inline-block;background:#ffcc00;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
 .btn-green{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
 .btn-outline{display:inline-block;background:transparent;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:2px solid #ffcc00}
@@ -46,7 +48,7 @@ footer{background:#000;color:#aaa;padding:25px 18px;text-align:center;font-size:
 footer img{height:70px;width:auto;margin-bottom:10px}
 footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 #chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
-/* TALKING ASSISTANT - ADDED ONLY, NOTHING ELSE CHANGED */
+/* TALKING ASSISTANT */
 #talkBtn{position:fixed;bottom:95px;right:20px;background:#ffcc00;color:black;border:none;padding:12px 16px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:100;box-shadow:0 3px 10px rgba(0,0,0,0.3)}
 #talkBox{position:fixed;bottom:150px;right:20px;width:300px;max-width:90vw;background:white;border-radius:16px;box-shadow:0 5px 20px rgba(0,0,0,0.3);z-index:101;display:none;overflow:hidden}
 #talkBoxHeader{background:#0a1a2f;color:white;padding:14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
@@ -72,7 +74,9 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 </header>
 
 <section class="hero" id="home">
-<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
+<img class="hero-bg" src="landscaping-1.jpeg" alt="">
+<div class="hero-content">
+<img class="logo" src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
 <br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">100% BLACK OWNED • FREE QUOTE • FREE SITE VISIT</span>
 <h1>MASHOBANE FAMILY GROUP (PTY) LTD <span>Building Strong. Building Trust.</span></h1>
 <p>One team for everything - Plumbing, Building, Luxury TV Stands & Carpentry, Steel Works, Landscaping & Electrical. Clean work, fair prices, on time.</p>
@@ -80,6 +84,7 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <a class="btn-green" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20free%20quote">Get A Free Quote</a>
 <br>
 <a class="btn-outline" href="#contact">Contact Us</a>
+</div>
 </section>
 
 <section class="section" id="services" style="background:white">
@@ -156,7 +161,6 @@ Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
 © 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.
 </footer>
 
-<!-- TALKING ASSISTANT - ADDED ONLY -->
 <button id="talkBtn" onclick="toggleTalk()">🔊 Talk To Us</button>
 <div id="talkBox">
 <div id="talkBoxHeader"><span>🗣️ Mashobane Assistant</span><span onclick="toggleTalk()" style="cursor:pointer">✕</span></div>
@@ -173,7 +177,6 @@ function sendWhatsApp(){
   var text = "Hi Mashobane, my name is " + name + ". I need: " + service + ". " + msg;
   window.open("https://wa.me/27670300602?text=" + encodeURIComponent(text), "_blank");
 }
-// TALKING ASSISTANT - ADDED ONLY
 function speak(text){
   if('speechSynthesis' in window){
     window.speechSynthesis.cancel();
