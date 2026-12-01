@@ -3,200 +3,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Work Gallery | Mashobane Family Group Pty Ltd</title>
+<title>Our Work | Mashobane Family Group</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f4f4;color:#222}
 header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header img{height:95px;width:auto;object-fit:contain;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,0.4))}
+header img{height:90px;width:auto;object-fit:contain}
 nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
-nav a:hover{color:#ffcc00}
 nav a.active{color:#ffcc00}
 .hero{background:#0a1a2f;color:white;text-align:center;padding:40px 20px 30px}
-.hero img{height:110px;width:auto;object-fit:contain;margin-bottom:10px}
+.hero img{height:105px;width:auto;object-fit:contain;margin-bottom:10px}
 .hero h1{font-size:36px;color:#ffcc00}
-.hero p{margin-top:10px;line-height:1.6;max-width:700px;margin-left:auto;margin-right:auto}
+.hero p{margin-top:10px;line-height:1.6;max-width:700px;margin:auto}
 .btn{display:inline-block;background:#ffcc00;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
 .btn-green{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
 .btn-white{display:inline-block;background:white;color:black;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px;border:1px solid #ddd}
 .section{padding:40px 20px;max-width:1100px;margin:auto;text-align:center}
 .section h2{font-size:30px;margin-bottom:8px}
 .section p.sub{color:#555;line-height:1.6;max-width:750px;margin:0 auto}
-.filter-bar{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.filter-bar button{background:white;border:1px solid #ddd;padding:9px 16px;border-radius:20px;cursor:pointer;font-weight:bold}
-.filter-bar button.active{background:#0a1a2f;color:#ffcc00;border-color:#0a1a2f}
-.gallery{margin-top:25px;text-align:left}
-.cat-title{background:#0a1a2f;color:white;padding:12px 16px;border-radius:10px;margin:28px 0 14px;font-size:19px}
-.cat-title span{color:#ffcc00}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
-.card img{width:100%;height:230px;object-fit:cover;display:block}
-.card-body{padding:14px}
-.card-body h3{font-size:16px;margin-bottom:5px}
-.card-body p{font-size:13px;color:#666;line-height:1.5}
-.card-body a{color:#0a1a2f;font-weight:bold;text-decoration:none;font-size:13px}
-.why{background:white}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:25px;text-align:left}
+.service-card{background:white;padding:20px;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,0.08);border-top:4px solid #ffcc00}
+.service-card h3{margin-bottom:8px}
+.service-card p{color:#555;font-size:14px;line-height:1.6}
 .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px;margin-top:25px;text-align:left}
 .why-card{background:#f8f8f8;padding:20px;border-radius:14px;border-left:5px solid #ffcc00}
 .why-card h3{margin-bottom:8px}
 .why-card p{color:#555;font-size:14px;line-height:1.6}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:25px}
-.step{background:white;padding:20px;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
-.step b{font-size:32px;color:#ffcc00}
-.review{background:white;padding:20px;border-radius:14px;text-align:left;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
-.review p{line-height:1.6;color:#444}
-.areas{background:#eef2f5;padding:12px;border-radius:20px;display:inline-block;margin-top:15px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
+.card img{width:100%;height:240px;object-fit:cover;display:block}
+.cat-label{background:#0a1a2f;color:white;padding:12px 16px;border-radius:10px;margin:30px 0 0;text-align:left;font-size:18px}
+.cat-label span{color:#ffcc00}
 .share-box{background:#0a1a2f;color:white;padding:30px 20px;text-align:center}
-.share-box h2{color:#ffcc00}
 .share-box input{width:100%;max-width:500px;padding:12px;border-radius:10px;border:none;margin-top:15px;text-align:center}
 .share-box button{background:#ffcc00;border:none;padding:12px 22px;border-radius:10px;font-weight:bold;cursor:pointer;margin-top:10px}
 .contact{background:#0a1a2f;color:white;padding:45px 20px;text-align:center;border-top:3px solid #ffcc00}
-.contact h2{color:#ffcc00;font-size:32px}
+.contact h2{color:#ffcc00}
 .contact a{color:#ffcc00;text-decoration:none;font-weight:bold}
 footer{background:#000;color:#aaa;padding:25px 18px;text-align:center;font-size:13px;line-height:1.7}
 footer img{height:70px;width:auto;margin-bottom:10px}
 footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
-#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.3);z-index:100}
-@media(max-width:600px){header img{height:72px}nav a{margin-left:7px;font-size:12px}.hero h1{font-size:28px}}
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
 </style>
 </head>
 <body>
 
 <header>
-<img src="mashobane-logo.jng.jpeg" alt="Mashobane Family Group Logo">
+<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
 <nav>
-<a href="index.html">Home</a>
-<a href="index.html#services">Services</a>
-<a href="work.html" class="active">Our Work Gallery</a>
-<a href="index.html#contact">Contact</a>
+<a href="mashobane-family-group.html">Home</a>
+<a href="mashobane-family-group.html#services">Services</a>
+<a href="work.html" class="active">Our Work</a>
+<a href="mashobane-family-group.html#contact">Contact</a>
 </nav>
 </header>
 
 <section class="hero">
 <img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
-<br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">OUR WORK GALLERY • REAL WORK • REAL RESULTS</span>
-<h1>Our Work Gallery</h1>
-<p>Not stock photos. Real work done by Mashobane Family Group for real clients. Plumbing, building, luxury carpentry, steel works, gate automation & landscaping.</p>
-<a class="btn" href="#gallery">View Gallery ↓</a>
-<a class="btn-green" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20saw%20your%20work%20gallery%20and%20I%20need%20a%20quote">Get A Free Quote</a>
+<br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">OUR WORK • REAL WORK • REAL RESULTS</span>
+<h1>Our Work</h1>
+<p>Real work done by Mashobane Family Group for real clients.</p>
+<a class="btn" href="#gallery">View Our Work ↓</a>
+<a class="btn-green" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20saw%20your%20work%20and%20I%20need%20a%20quote">Get A Free Quote</a>
 </section>
 
-<!-- WHY US - NEW INFO NOT ON PAGE 1 -->
-<section class="section why">
-<h2>Why Us? Why Mashobane?</h2>
-<p class="sub">Anyone can promise. We show you. Here is why 1,300+ people trust us on Instagram and why clients call us back again.</p>
-<div class="why-grid">
-<div class="why-card"><h3>✅ 100% Black Owned</h3><p>Proudly South African, proudly black-owned. We build for our community, with our community.</p></div>
-<div class="why-card"><h3>✅ Free Site Visit & Free Quote</h3><p>We come to you, we see the job properly, we quote fairly. No hidden costs, no surprises.</p></div>
-<div class="why-card"><h3>✅ One Team For Everything</h3><p>Plumbing, building, electrical, carpentry, steel, gates & landscaping - one call, one team, done right.</p></div>
-<div class="why-card"><h3>✅ Clean, Neat & On Time</h3><p>We respect your home. We clean up, we arrive on time, we finish what we start.</p></div>
-<div class="why-card"><h3>✅ Quality Materials</h3><p>We use materials that last. We supply & deliver to site so you don't stress.</p></div>
-<div class="why-card"><h3>✅ After-Service Support</h3><p>If something is not right, we come back and fix it. Your trust is more important than one job.</p></div>
-</div>
-</section>
-
-<!-- GALLERY -->
-<section class="section" id="gallery">
-<h2>Our Work Gallery</h2>
-<p class="sub">Tap a category to filter. Tap WhatsApp under any picture to ask for the same job.</p>
-
-<div class="filter-bar">
-<button class="active" onclick="filterAll(this)">All Work</button>
-<button onclick="filterCat('plumbing',this)">Plumbing</button>
-<button onclick="filterCat('building',this)">Building</button>
-<button onclick="filterCat('carpentry',this)">Luxury TV Stands</button>
-<button onclick="filterCat('steel',this)">Steel / Gates</button>
-<button onclick="filterCat('automation',this)">Gate Automation</button>
-<button onclick="filterCat('landscaping',this)">Landscaping</button>
-<button onclick="filterCat('electrical',this)">Electrical</button>
-</div>
-
-<div class="gallery">
-
-<!-- PLUMBING -->
-<div class="cat plumbing"><div class="cat-title">🔧 PLUMBING <span>• Leaks, Geysers, Installations</span></div>
-<div class="grid">
-<div class="card"><img src="mashobane-work1.pgn.jpeg" alt="Plumbing"><div class="card-body"><h3>Plumbing - Leak Repair</h3><p>Leak fixed, pipes tested, wall left neat and clean.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing%20like%20this">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="mashobane-work2.pgn.jpeg" alt="Plumbing"><div class="card-body"><h3>Plumbing - Full Installation</h3><p>Full plumbing works for new build / renovation.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing%20installation">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- BUILDING -->
-<div class="cat building"><div class="cat-title">🏗️ BUILDING & CONSTRUCTION <span>• Houses, Extensions, Renovations</span></div>
-<div class="grid">
-<div class="card"><img src="mashobane-work3.pgn.jpeg" alt="Building"><div class="card-body"><h3>Building - House Project</h3><p>Building from foundation to finishing, managed start to finish.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building%20work">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="mashobane-work4.pgn.jpeg" alt="Building"><div class="card-body"><h3>Building - Extension / Renovation</h3><p>Extra rooms, extensions and full renovations.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20an%20extension">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- CARPENTRY - TV STANDS -->
-<div class="cat carpentry"><div class="cat-title">🪵 LUXURY CARPENTRY <span>• TV Stands, Kitchens, Cupboards</span></div>
-<div class="grid">
-<div class="card"><img src="mashobane-work5.pgn.jpeg" alt="TV Stand"><div class="card-body"><h3>Luxury TV Stand - Modern Design</h3><p>Custom-built luxury TV stand. Clean lines, premium finish.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="mashobane-work6.pgn.jpeg" alt="TV Stand"><div class="card-body"><h3>Luxury TV Stand - Floating Unit</h3><p>Floating TV unit with storage. Made to fit your wall perfectly.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20floating%20TV%20stand">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- STEEL / GATES -->
-<div class="cat steel"><div class="cat-title">🔩 STEEL WORKS <span>• Gates, Burglar Bars, Carports</span></div>
-<div class="grid">
-<div class="card"><img src="mashobane-work7.pgn.jpeg" alt="Steel Gate"><div class="card-body"><h3>Steel Gate - Strong & Beautiful</h3><p>Custom steel gate, powder-coated, built to last.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20a%20steel%20gate">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="mashobane-work8.pgn.jpeg" alt="Steel Work"><div class="card-body"><h3>Steel Works - Burglar Bars / Carport</h3><p>Security + style. Burglar bars, carports & steel structures.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- AUTOMATION -->
-<div class="cat automation"><div class="cat-title">⚙️ GATE AUTOMATION <span>• Motors, Garage Doors, Remotes</span></div>
-<div class="grid">
-<div class="card"><img src="mashobane-work10.pgn.jpeg.png" alt="Gate Automation"><div class="card-body"><h3>Gate Automation - Sliding Gate Motor</h3><p>Automatic sliding gate with remote. Installation + servicing.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20gate%20automation">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- LANDSCAPING -->
-<div class="cat landscaping"><div class="cat-title">🌿 LANDSCAPING <span>• Luxury Gardens, Paving, Outdoor Living</span></div>
-<div class="grid">
-<div class="card"><img src="landscaping-1.jpeg" alt="Landscaping 1"><div class="card-body"><h3>Landscaping - Luxury Garden Design</h3><p>Beautiful garden layout, plants, stones & clean edges.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="landscaping-2.jpeg" alt="Landscaping 2"><div class="card-body"><h3>Landscaping - Garden Makeover</h3><p>From messy yard to luxury outdoor space.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20a%20garden%20makeover">WhatsApp for this job →</a></div></div>
-<div class="card"><img src="landscaping-3.jpeg" alt="Landscaping 3"><div class="card-body"><h3>Landscaping - Outdoor Living</h3><p>Paving, plants & outdoor space you will love to sit in.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20outdoor%20living">WhatsApp for this job →</a></div></div>
-</div></div>
-
-<!-- ELECTRICAL -->
-<div class="cat electrical"><div class="cat-title">⚡ ELECTRICAL WORKS <span>• Wiring, DB Boards, Lights</span></div>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800" alt="Electrical"><div class="card-body"><h3>Electrical - Wiring & DB Board</h3><p>Safe wiring, DB boards, plugs, lights & fault finding.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical%20work">WhatsApp for this job →</a></div></div>
-</div></div>
-
-</div>
-</section>
-
-<!-- HOW WE WORK -->
+<!-- SERVICES WE OFFER -->
 <section class="section" style="background:white">
-<h2>How We Work - Simple 3 Steps</h2>
-<p class="sub">No stress. No confusion. Just this:</p>
-<div class="steps">
-<div class="step"><b>1</b><h3>Send Us A Message</h3><p>WhatsApp or call 067 030 0602. Send a photo of what you need.</p></div>
-<div class="step"><b>2</b><h3>Free Site Visit</h3><p>We come, we measure, we check properly and give you a fair quote.</p></div>
-<div class="step"><b>3</b><h3>We Build & You Relax</h3><p>We do the work, we clean up, you enjoy the result.</p></div>
+<h2>Services We Offer</h2>
+<p class="sub">One team for everything your home or business needs.</p>
+<div class="services-grid">
+<div class="service-card"><h3>🔧 Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance.</p></div>
+<div class="service-card"><h3>🏗️ Building & Construction</h3><p>Houses, extensions, renovations, from foundation to finishing.</p></div>
+<div class="service-card"><h3>🪵 Luxury TV Stands & Carpentry</h3><p>Custom TV stands, kitchens, cupboards & built-ins.</p></div>
+<div class="service-card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports & steel structures.</p></div>
+<div class="service-card"><h3>🌿 Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living.</p></div>
+<div class="service-card"><h3>⚡ Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding.</p></div>
 </div>
-<div class="areas">📍 <b>Areas We Serve:</b> Kempton Park • Johannesburg • Pretoria • Ekurhuleni • Gauteng - Call us if you are outside, we still try to help.</div>
 </section>
 
-<!-- REVIEWS -->
+<!-- WHY US -->
 <section class="section">
-<h2>What Clients Say</h2>
+<h2>Why Us</h2>
+<p class="sub">Why clients trust us and call us back again.</p>
 <div class="why-grid">
-<div class="review"><p>⭐⭐⭐⭐⭐</p><p>"They fixed my plumbing same day and left everything clean. I will call them again."</p><p><b>- Client, Kempton Park</b></p></div>
-<div class="review"><p>⭐⭐⭐⭐⭐</p><p>"My TV stand looks like something from a showroom. Luxury work, fair price."</p><p><b>- Client, Johannesburg</b></p></div>
-<div class="review"><p>⭐⭐⭐⭐⭐</p><p>"Gate motor installed and working perfectly. Professional team, on time."</p><p><b>- Client, Ekurhuleni</b></p></div>
+<div class="why-card"><h3>✅ 100% Black Owned</h3><p>Proudly South African, proudly black-owned.</p></div>
+<div class="why-card"><h3>✅ Free Site Visit & Free Quote</h3><p>We come to you, we quote fairly. No hidden costs.</p></div>
+<div class="why-card"><h3>✅ One Team For Everything</h3><p>Plumbing, building, carpentry, steel & landscaping.</p></div>
+<div class="why-card"><h3>✅ Clean, Neat & On Time</h3><p>We respect your home. We clean up, we finish what we start.</p></div>
 </div>
 </section>
 
-<!-- SHARE / COPY LINK -->
+<!-- OUR WORK GALLERY - NO HEADINGS ON PICTURES, JUST PICTURES -->
+<section class="section" id="gallery" style="background:white">
+<h2>Our Work</h2>
+<p class="sub">Tap WhatsApp under the gallery to ask for the same job.</p>
+
+<div class="cat-label">🏗️ Building & Construction</div>
+<div class="grid">
+<div class="card"><img src="mashobane-work3.pgn.jpeg"></div>
+<div class="card"><img src="mashobane-work4.pgn.jpeg"></div>
+</div>
+
+<div class="cat-label">🪵 Luxury TV Stands</div>
+<div class="grid">
+<div class="card"><img src="mashobane-work5.pgn.jpeg"></div>
+<div class="card"><img src="mashobane-work6.pgn.jpeg"></div>
+</div>
+
+<div class="cat-label">🔩 Steel Works</div>
+<div class="grid">
+<div class="card"><img src="mashobane-work7.pgn.jpeg"></div>
+<div class="card"><img src="mashobane-work8.pgn.jpeg"></div>
+</div>
+
+<div class="cat-label">🌿 Landscaping</div>
+<div class="grid">
+<div class="card"><img src="landscaping-1.jpeg"></div>
+<div class="card"><img src="landscaping-2.jpeg"></div>
+<div class="card"><img src="landscaping-3.jpeg"></div>
+</div>
+
+<div class="cat-label">⚡ Electrical</div>
+<div class="grid">
+<div class="card"><img src="mashobane-work10.pgn.jpeg.png"></div>
+<div class="card"><img src="mashobane-work1.pgn.jpeg"></div>
+<div class="card"><img src="mashobane-work2.pgn.jpeg"></div>
+</div>
+
+<br>
+<a class="btn-green" href="https://wa.me/27670300602?text=Hi%2C%20I%20saw%20your%20work%20gallery%20and%20I%20want%20the%20same">WhatsApp Us For This Work</a>
+</section>
+
 <section class="share-box">
 <h2>Share This Gallery</h2>
-<p>Copy the link and send it to a friend who needs building work.</p>
-<input id="pageLink" readonly value="https://your-username.github.io/Troy/work.html">
+<p>Copy the link and send it to a friend.</p>
+<input id="pageLink" readonly value="https://troysite.github.io/Troy/work.html">
 <br>
 <button onclick="copyLink()">📋 Copy Link</button>
-<p id="copiedMsg" style="margin-top:10px;color:#ffcc00;display:none">Link copied! Now paste it on WhatsApp / Facebook.</p>
+<p id="copiedMsg" style="margin-top:10px;color:#ffcc00;display:none">Link copied!</p>
 <div style="margin-top:18px">
-<a class="btn-green" href="https://wa.me/?text=Check%20Mashobane%20Family%20Group%20Our%20Work%20Gallery%20-%20https%3A%2F%2Fyour-username.github.io%2FTroy%2Fwork.html">Share on WhatsApp</a>
-<a class="btn-white" href="index.html">← Back To Home</a>
+<a class="btn-green" href="https://wa.me/?text=Check%20Mashobane%20Work%20Gallery%20-%20https%3A%2F%2Ftroysite.github.io%2FTroy%2Fwork.html">Share on WhatsApp</a>
+<a class="btn-white" href="mashobane-family-group.html">← Back To Home</a>
 </div>
 </section>
 
@@ -204,19 +151,15 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <h2>Get A Free Quote Today</h2>
 <p style="margin-top:12px">Saw something you like? Let's do yours next.</p>
 <p style="margin-top:18px;font-size:22px"><b>Phone / WhatsApp:</b> <a href="tel:0670300602">067 030 0602</a></p>
-<p style="margin-top:10px">Email: info@mashobanefamily.co.za</p>
-<br>
-<a class="btn" href="https://wa.me/27670300602">WhatsApp Now</a>
+<br><a class="btn" href="https://wa.me/27670300602">WhatsApp Now</a>
 </section>
 
-<!-- PROPER FOOTER -->
 <footer>
-<img src="mashobane-logo.jng.jpeg" alt="Mashobane Family Group">
-<br>
+<img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo"><br>
 <b style="color:white">MASHOBANE FAMILY GROUP (PTY) LTD</b><br>
 Building Strong. Building Trust.<br>
-100% Black Owned • Construction • Contracting • Security & Automation • Landscaping<br><br>
-<a href="index.html">Home</a> | <a href="index.html#services">Services</a> | <a href="work.html">Our Work Gallery</a> | <a href="index.html#contact">Contact</a><br><br>
+100% Black Owned • Construction • Contracting • Landscaping<br><br>
+<a href="mashobane-family-group.html">Home</a> | <a href="mashobane-family-group.html#services">Services</a> | <a href="work.html">Our Work</a> | <a href="mashobane-family-group.html#contact">Contact</a><br><br>
 Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
 © 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.
 </footer>
@@ -224,30 +167,12 @@ Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
 <button id="chatBtn" onclick="window.location.href='https://wa.me/27670300602'">💬</button>
 
 <script>
-function filterCat(cat,btn){
-  document.querySelectorAll('.filter-bar button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.cat').forEach(c=>{
-    c.style.display = c.classList.contains(cat) ? 'block' : 'none';
-  });
-  document.getElementById('gallery').scrollIntoView({behavior:'smooth'});
-}
-function filterAll(btn){
-  document.querySelectorAll('.filter-bar button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.cat').forEach(c=>c.style.display='block');
-}
 function copyLink(){
   let link = document.getElementById('pageLink');
   link.select();
-  navigator.clipboard.writeText(link.value).then(()=>{
-    document.getElementById('copiedMsg').style.display='block';
-  });
+  navigator.clipboard.writeText(link.value).then(()=>{ document.getElementById('copiedMsg').style.display='block'; });
 }
-// Auto fill real link when live
-window.onload = function(){
-  document.getElementById('pageLink').value = window.location.href;
-}
+window.onload = function(){ document.getElementById('pageLink').value = window.location.href; }
 </script>
 
 </body>
