@@ -11,9 +11,17 @@ header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-con
 header img{height:90px;width:auto;object-fit:contain}
 nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
 nav a.active{color:#ffcc00}
-.hero{background:#0a1a2f;color:white;text-align:center;padding:45px 20px 35px}
-.hero img{height:115px;width:auto;object-fit:contain;margin-bottom:10px}
-.hero h1{font-size:38px;color:#ffcc00;line-height:1.2}
+
+/* LANDSCAPING BACKGROUND - BUILT INSIDE THE CODE, NO PICTURE NEEDED */
+.hero{
+background:
+linear-gradient(rgba(10,26,47,0.75), rgba(10,26,47,0.75)),
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='500' viewBox='0 0 1200 500'%3E%3Crect width='1200' height='500' fill='%2387CEEB'/%3E%3Ccircle cx='1000' cy='70' r='50' fill='%23FFCC00'/%3E%3Ccircle cx='200' cy='80' r='35' fill='white' opacity='0.9'/%3E%3Ccircle cx='250' cy='80' r='28' fill='white' opacity='0.9'/%3E%3Ccircle cx='700' cy='60' r='30' fill='white' opacity='0.8'/%3E%3Ccircle cx='750' cy='60' r='25' fill='white' opacity='0.8'/%3E%3Cellipse cx='600' cy='520' rx='700' ry='180' fill='%232E7D32'/%3E%3Cellipse cx='200' cy='480' rx='350' ry='120' fill='%234CAF50'/%3E%3Cellipse cx='1000' cy='480' rx='350' ry='120' fill='%234CAF50'/%3E%3Crect x='520' y='280' width='160' height='120' fill='%23FFF3E0'/%3E%3Cpolygon points='500,280 700,280 600,210' fill='%23B71C1C'/%3E%3Crect x='580' y='330' width='40' height='70' fill='%23795548'/%3E%3Crect x='540' y='300' width='35' height='35' fill='%2387CEEB'/%3E%3Crect x='625' y='300' width='35' height='35' fill='%2387CEEB'/%3E%3Crect x='150' y='320' width='12' height='90' fill='%23795548'/%3E%3Ccircle cx='156' cy='300' r='55' fill='%232E7D32'/%3E%3Ccircle cx='1050' y='300' r='55' fill='%232E7D32'/%3E%3Crect x='1044' y='320' width='12' height='90' fill='%23795548'/%3E%3Ccircle cx='350' cy='430' r='12' fill='%23FF5252'/%3E%3Ccircle cx='400' cy='445' r='12' fill='%23FFEB3B'/%3E%3Ccircle cx='800' cy='430' r='12' fill='%23FF5252'/%3E%3Ccircle cx='850' cy='445' r='12' fill='%23FFEB3B'/%3E%3Cpath d='M0 450 Q300 400 600 450 T1200 450 L1200 500 L0 500 Z' fill='%23A1887F' opacity='0.6'/%3E%3C/svg%3E");
+background-size:cover;
+background-position:center;
+color:white;text-align:center;padding:45px 20px 35px}
+.hero img{height:115px;width:auto;object-fit:contain;margin-bottom:10px;background:white;padding:8px;border-radius:14px}
+.hero h1{font-size:38px;color:#ffcc00;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,0.5)}
 .hero h1 span{color:white;font-size:22px;display:block;margin-top:5px}
 .hero p{margin-top:12px;line-height:1.6;max-width:750px;margin-left:auto;margin-right:auto}
 .btn{display:inline-block;background:#ffcc00;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
@@ -27,13 +35,12 @@ nav a.active{color:#ffcc00}
 .card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08);padding:20px}
 .card h3{margin-bottom:8px}
 .card p{color:#555;font-size:14px;line-height:1.6}
-.card img{width:100%;height:200px;object-fit:cover;border-radius:10px;margin-bottom:12px;display:block}
+.work-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px}
+.work-preview img{width:100%;height:240px;object-fit:cover;border-radius:14px;display:block}
 .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px;margin-top:25px;text-align:left}
 .why-card{background:#f8f8f8;padding:20px;border-radius:14px;border-left:5px solid #ffcc00}
 .why-card h3{margin-bottom:8px}
 .why-card p{color:#555;font-size:14px;line-height:1.6}
-.work-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px}
-.work-preview img{width:100%;height:240px;object-fit:cover;border-radius:14px;display:block}
 .contact{background:#0a1a2f;color:white;padding:45px 20px;text-align:center}
 .contact h2{color:#ffcc00}
 .contact a{color:#ffcc00;text-decoration:none;font-weight:bold}
@@ -59,7 +66,6 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 </nav>
 </header>
 
-<!-- HOME / HERO -->
 <section class="hero" id="home">
 <img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
 <br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">100% BLACK OWNED • FREE QUOTE • FREE SITE VISIT</span>
@@ -71,21 +77,19 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <a class="btn-outline" href="#contact">Contact Us</a>
 </section>
 
-<!-- SERVICES -->
 <section class="section" id="services" style="background:white">
 <h2>Services We Offer</h2>
 <p class="sub">Professional work for your home or business. Tap a service to ask for a quote.</p>
 <div class="grid">
-<div class="card"><h3>🔧 Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance. Neat, tested and guaranteed.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing">Get Plumbing Quote →</a></div>
-<div class="card"><h3>🏗️ Building & Construction</h3><p>Houses, extensions, renovations. From foundation to finishing - we build it strong.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building">Get Building Quote →</a></div>
-<div class="card"><h3>🪵 Luxury TV Stands & Carpentry</h3><p>Custom luxury TV stands, kitchens, cupboards & built-ins. Premium finish.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">Get Carpentry Quote →</a></div>
-<div class="card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports & steel structures. Strong, secure and beautiful.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">Get Steel Quote →</a></div>
-<div class="card"><h3>🌿 Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living spaces you will love.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">Get Landscaping Quote →</a></div>
-<div class="card"><h3>⚡ Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding. Safe and compliant.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical">Get Electrical Quote →</a></div>
+<div class="card"><h3>🔧 Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing">Get Plumbing Quote →</a></div>
+<div class="card"><h3>🏗️ Building & Construction</h3><p>Houses, extensions, renovations. From foundation to finishing.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building">Get Building Quote →</a></div>
+<div class="card"><h3>🪵 Luxury TV Stands & Carpentry</h3><p>Custom luxury TV stands, kitchens, cupboards & built-ins.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">Get Carpentry Quote →</a></div>
+<div class="card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports & steel structures.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">Get Steel Quote →</a></div>
+<div class="card"><h3>🌿 Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">Get Landscaping Quote →</a></div>
+<div class="card"><h3>⚡ Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical">Get Electrical Quote →</a></div>
 </div>
 </section>
 
-<!-- OUR WORK PREVIEW - LINKS TO PAGE 2 -->
 <section class="section" id="work">
 <h2>Our Work</h2>
 <p class="sub">Real work. Real results. Tap below to see the full gallery.</p>
@@ -100,7 +104,6 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <a class="btn-green" href="https://wa.me/27670300602?text=Hi%2C%20I%20saw%20your%20work%20and%20I%20want%20the%20same">I Want This Work</a>
 </section>
 
-<!-- WHY US -->
 <section class="section" style="background:white">
 <h2>Why Us</h2>
 <p class="sub">Why clients trust us and call us back again.</p>
@@ -112,30 +115,19 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
 <h2>Get A Free Quote Today</h2>
 <p style="margin-top:12px">Tell us what you need. We will call you back.</p>
 <p style="margin-top:18px;font-size:22px"><b>Phone / WhatsApp:</b> <a href="tel:0670300602">067 030 0602</a></p>
 <p style="margin-top:8px">Email: info@mashobanefamily.co.za</p>
-
 <div class="contact-box">
 <label>Your Name</label>
 <input id="name" placeholder="e.g. Thabo">
 <label>What do you need?</label>
-<select id="service">
-<option>Plumbing</option>
-<option>Building & Construction</option>
-<option>Luxury TV Stand / Carpentry</option>
-<option>Steel Works</option>
-<option>Landscaping</option>
-<option>Electrical</option>
-<option>Other</option>
-</select>
+<select id="service"><option>Plumbing</option><option>Building & Construction</option><option>Luxury TV Stand / Carpentry</option><option>Steel Works</option><option>Landscaping</option><option>Electrical</option><option>Other</option></select>
 <label>Your Message</label>
 <textarea id="msg" rows="3" placeholder="Tell us what you need..."></textarea>
 <button onclick="sendWhatsApp()">Send on WhatsApp</button>
-<p style="font-size:12px;color:#777;text-align:center;margin-top:10px">This opens WhatsApp with your message ready to send.</p>
 </div>
 <br>
 <a class="btn" href="work.html">See Our Work →</a>
@@ -152,7 +144,6 @@ Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
 </footer>
 
 <button id="chatBtn" onclick="window.location.href='https://wa.me/27670300602'">💬</button>
-
 <script>
 function sendWhatsApp(){
   var name = document.getElementById('name').value || 'Hi';
@@ -162,6 +153,5 @@ function sendWhatsApp(){
   window.open("https://wa.me/27670300602?text=" + encodeURIComponent(text), "_blank");
 }
 </script>
-
 </body>
 </html>
