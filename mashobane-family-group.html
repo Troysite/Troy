@@ -6,58 +6,95 @@
 <title>Mashobane Family Group (Pty) Ltd | Building Strong. Building Trust.</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f4f4;color:#222}
-header{background:#0a1a2f;color:white;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header img{height:90px;width:auto;object-fit:contain}
-nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
-nav a.active{color:#ffcc00}
+body{background:#fff;color:#222}
+a{text-decoration:none}
 
-/* HERO - FILLS WHOLE SCREEN, FADED */
-.hero{position:relative;overflow:hidden;background:#0a1a2f;color:white;text-align:center;padding:70px 20px 70px;min-height:520px;display:flex;align-items:center;justify-content:center}
-.hero-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.35;z-index:0}
-.hero-content{position:relative;z-index:1;max-width:800px}
-.hero img.logo{height:115px;width:auto;object-fit:contain;margin-bottom:10px}
-.hero h1{font-size:38px;color:#ffcc00;line-height:1.2}
-.hero h1 span{color:white;font-size:22px;display:block;margin-top:5px}
-.hero p{margin-top:12px;line-height:1.6;max-width:750px;margin-left:auto;margin-right:auto}
+/* TOP BAR - LIKE SCREENSHOT */
+header{background:#fff;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
+header img{height:62px;width:auto;object-fit:contain}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:#0a1a2f;font-weight:700;font-size:14px}
+nav a.active{color:#c9a100}
+.btn-top{background:#0a1a2f;color:#fff;padding:11px 20px;border-radius:8px;font-weight:bold;font-size:14px}
+.btn-top span{color:#ffcc00}
 
-.btn{display:inline-block;background:#ffcc00;color:black;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
-.btn-green{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px}
-.btn-outline{display:inline-block;background:transparent;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:2px solid #ffcc00}
-.section{padding:45px 20px;max-width:1100px;margin:auto;text-align:center}
-.section h2{font-size:30px;margin-bottom:8px}
-.section p.sub{color:#555;line-height:1.6;max-width:750px;margin:0 auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px;text-align:left}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.08);padding:20px}
-.card h3{margin-bottom:8px}
-.card p{color:#555;font-size:14px;line-height:1.6}
-.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px;margin-top:25px;text-align:left}
-.why-card{background:#f8f8f8;padding:20px;border-radius:14px;border-left:5px solid #ffcc00}
-.why-card h3{margin-bottom:8px}
-.why-card p{color:#555;font-size:14px;line-height:1.6}
-.work-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin-top:25px}
-.work-preview img{width:100%;height:240px;object-fit:cover;border-radius:14px;display:block}
-.contact{background:#0a1a2f;color:white;padding:45px 20px;text-align:center}
-.contact h2{color:#ffcc00}
-.contact a{color:#ffcc00;text-decoration:none;font-weight:bold}
-.contact-box{background:white;color:#222;max-width:600px;margin:25px auto 0;padding:25px;border-radius:14px;text-align:left}
+/* HERO - SPLIT STYLE, FILLS SCREEN */
+.hero{display:grid;grid-template-columns:1.05fr 0.95fr;min-height:560px;background:#0a1a2f}
+.hero-left{background:#0a1a2f;color:#fff;padding:55px 45px;display:flex;flex-direction:column;justify-content:center}
+.hero-left .badge{background:#ffcc00;color:#000;display:inline-block;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:800;width:fit-content}
+.hero-left h1{font-size:44px;line-height:1.1;margin:18px 0 10px;color:#fff}
+.hero-left h1 span{color:#ffcc00}
+.hero-left p{color:#d8dee8;line-height:1.7;max-width:520px}
+.hero-btns{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.btn-yellow{background:#ffcc00;color:#000;padding:14px 24px;border-radius:10px;font-weight:800}
+.btn-green{background:#25D366;color:#fff;padding:14px 24px;border-radius:10px;font-weight:800}
+.btn-outline{border:2px solid #fff;color:#fff;padding:12px 22px;border-radius:10px;font-weight:800}
+.hero-stats{display:flex;gap:28px;margin-top:30px}
+.hero-stats b{font-size:22px;color:#ffcc00;display:block}
+.hero-stats span{font-size:13px;color:#cbd5e1}
+.hero-right{position:relative;overflow:hidden;min-height:360px}
+.hero-right img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.95}
+.hero-right:after{content:"";position:absolute;inset:0;background:linear-gradient(to right, #0a1a2f 0%, rgba(10,26,47,0.15) 22%, rgba(10,26,47,0) 45%)}
+.hero-card{position:absolute;left:18px;bottom:18px;z-index:2;background:#fff;color:#0a1a2f;padding:14px 16px;border-radius:14px;box-shadow:0 5px 20px rgba(0,0,0,0.25);max-width:260px}
+.hero-card b{font-size:15px}
+.hero-card p{font-size:13px;color:#555;margin-top:4px;line-height:1.5}
+
+/* SERVICES */
+.section{padding:55px 22px;max-width:1150px;margin:auto}
+.section h2{font-size:32px;color:#0a1a2f;text-align:center}
+.section p.sub{color:#666;text-align:center;margin-top:8px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:#fff;border:1px solid #eee;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,0.05)}
+.card .icon{width:52px;height:52px;border-radius:12px;background:#fff8d6;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px}
+.card h3{color:#0a1a2f;margin-bottom:8px}
+.card p{color:#666;font-size:14px;line-height:1.6}
+.card a{color:#0a1a2f;font-weight:800;font-size:14px;display:inline-block;margin-top:12px}
+
+/* WORK PREVIEW */
+.work-preview{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.work-preview img{width:100%;height:210px;object-fit:cover;border-radius:14px;display:block}
+
+/* WHY US */
+.why{background:#f7f8fa;padding:55px 22px}
+.why-inner{max-width:1150px;margin:auto}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.why-card{background:#fff;padding:22px;border-radius:16px;border-top:4px solid #ffcc00}
+.why-card h3{color:#0a1a2f;margin-bottom:8px}
+.why-card p{color:#666;font-size:14px;line-height:1.6}
+
+/* CONTACT */
+.contact{background:#0a1a2f;color:#fff;padding:55px 22px;text-align:center}
+.contact h2{color:#ffcc00;font-size:32px}
+.contact a{color:#ffcc00;font-weight:bold}
+.contact-box{background:#fff;color:#222;max-width:600px;margin:25px auto 0;padding:25px;border-radius:16px;text-align:left}
 .contact-box label{font-weight:bold;font-size:13px}
 .contact-box input,.contact-box select,.contact-box textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:6px 0 14px;font-size:15px}
-.contact-box button{background:#25D366;color:white;border:none;padding:14px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;cursor:pointer}
-footer{background:#000;color:#aaa;padding:25px 18px;text-align:center;font-size:13px;line-height:1.7}
+.contact-box button{background:#25D366;color:#fff;border:none;padding:14px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;cursor:pointer}
+footer{background:#000;color:#aaa;padding:28px 18px;text-align:center;font-size:13px;line-height:1.7}
 footer img{height:70px;width:auto;margin-bottom:10px}
-footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
-#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
-#talkBtn{position:fixed;bottom:95px;right:20px;background:#ffcc00;color:black;border:none;padding:12px 16px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:100;box-shadow:0 3px 10px rgba(0,0,0,0.3)}
-#talkBox{position:fixed;bottom:150px;right:20px;width:300px;max-width:90vw;background:white;border-radius:16px;box-shadow:0 5px 20px rgba(0,0,0,0.3);z-index:101;display:none;overflow:hidden}
-#talkBoxHeader{background:#0a1a2f;color:white;padding:14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
+footer a{color:#ffcc00;margin:0 8px}
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
+#talkBtn{position:fixed;bottom:95px;right:20px;background:#ffcc00;color:#000;border:none;padding:12px 16px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:100;box-shadow:0 3px 10px rgba(0,0,0,0.3)}
+#talkBox{position:fixed;bottom:150px;right:20px;width:300px;max-width:90vw;background:#fff;border-radius:16px;box-shadow:0 5px 20px rgba(0,0,0,0.3);z-index:101;display:none;overflow:hidden}
+#talkBoxHeader{background:#0a1a2f;color:#fff;padding:14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
 #talkMessages{padding:12px;height:220px;overflow-y:auto;font-size:14px;line-height:1.5}
 #talkMessages div{margin-bottom:10px;padding:8px 10px;border-radius:10px}
 .botMsg{background:#f4f4f4}
 .userMsg{background:#ffcc00;text-align:right}
 #talkInputRow{display:flex;padding:10px;border-top:1px solid #eee}
 #talkInput{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px}
-#talkSend{background:#25D366;color:white;border:none;padding:10px 14px;border-radius:20px;margin-left:6px;font-weight:bold;cursor:pointer}
+#talkSend{background:#25D366;color:#fff;border:none;padding:10px 14px;border-radius:20px;margin-left:6px;font-weight:bold;cursor:pointer}
+@media(max-width:800px){
+.hero{grid-template-columns:1fr}
+.hero-left{padding:35px 22px}
+.hero-left h1{font-size:34px}
+.hero-right{min-height:300px}
+.grid{grid-template-columns:1fr 1fr}
+.work-preview{grid-template-columns:1fr 1fr}
+.why-grid{grid-template-columns:1fr 1fr}
+nav{display:none}
+}
+@media(max-width:500px){.grid,.work-preview,.why-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -70,32 +107,40 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <a href="work.html">Our Work</a>
 <a href="#contact">Contact</a>
 </nav>
+<a class="btn-top" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20free%20quote">Get a <span>Free Quote</span> →</a>
 </header>
 
-<section class="hero" id="home">
-<img class="hero-bg" src="landscaping-1.jpeg" alt="">
-<div class="hero-content">
-<img class="logo" src="mashobane-logo.jng.jpeg" alt="Mashobane Logo">
-<br><span style="background:#ffcc00;color:black;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:bold">100% BLACK OWNED • FREE QUOTE • FREE SITE VISIT</span>
-<h1>MASHOBANE FAMILY GROUP (PTY) LTD <span>Building Strong. Building Trust.</span></h1>
+<section class="hero">
+<div class="hero-left">
+<span class="badge">100% BLACK OWNED • FREE QUOTE • FREE SITE VISIT</span>
+<h1>MASHOBANE<br>FAMILY GROUP<br><span>Building Strong.<br>Building Trust.</span></h1>
 <p>One team for everything - Plumbing, Building, Luxury TV Stands & Carpentry, Steel Works, Landscaping & Electrical. Clean work, fair prices, on time.</p>
-<a class="btn" href="work.html">See Our Work →</a>
+<div class="hero-btns">
+<a class="btn-yellow" href="work.html">See Our Work →</a>
 <a class="btn-green" href="https://wa.me/27670300602?text=Hi%20Mashobane%2C%20I%20need%20a%20free%20quote">Get A Free Quote</a>
-<br>
-<a class="btn-outline" href="#contact">Contact Us</a>
+</div>
+<div class="hero-stats">
+<div><b>6+</b><span>Services</span></div>
+<div><b>100%</b><span>Black Owned</span></div>
+<div><b>Free</b><span>Site Visit</span></div>
+</div>
+</div>
+<div class="hero-right">
+<img src="landscaping-1.jpeg" alt="Mashobane Landscaping Work">
+<div class="hero-card"><b>🌿 Landscaping & Outdoor Living</b><p>Luxury gardens, paving & garden makeovers. Real work by Mashobane.</p></div>
 </div>
 </section>
 
-<section class="section" id="services" style="background:white">
+<section class="section" id="services">
 <h2>Services We Offer</h2>
 <p class="sub">Professional work for your home or business. Tap a service to ask for a quote.</p>
 <div class="grid">
-<div class="card"><h3>🔧 Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing">Get Plumbing Quote →</a></div>
-<div class="card"><h3>🏗️ Building & Construction</h3><p>Houses, extensions, renovations. From foundation to finishing.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building">Get Building Quote →</a></div>
-<div class="card"><h3>🪵 Luxury TV Stands & Carpentry</h3><p>Custom luxury TV stands, kitchens, cupboards & built-ins.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">Get Carpentry Quote →</a></div>
-<div class="card"><h3>🔩 Steel Works</h3><p>Gates, burglar bars, carports & steel structures.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">Get Steel Quote →</a></div>
-<div class="card"><h3>🌿 Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">Get Landscaping Quote →</a></div>
-<div class="card"><h3>⚡ Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding.</p><br><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical">Get Electrical Quote →</a></div>
+<div class="card"><div class="icon">🔧</div><h3>Plumbing</h3><p>Leaks, geysers, installations, repairs & maintenance.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20plumbing">Get Plumbing Quote →</a></div>
+<div class="card"><div class="icon">🏗️</div><h3>Building & Construction</h3><p>Houses, extensions, renovations. From foundation to finishing.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20building">Get Building Quote →</a></div>
+<div class="card"><div class="icon">🪵</div><h3>Luxury TV Stands & Carpentry</h3><p>Custom luxury TV stands, kitchens, cupboards & built-ins.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20want%20a%20luxury%20TV%20stand">Get Carpentry Quote →</a></div>
+<div class="card"><div class="icon">🔩</div><h3>Steel Works</h3><p>Gates, burglar bars, carports & steel structures.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20steel%20work">Get Steel Quote →</a></div>
+<div class="card"><div class="icon">🌿</div><h3>Landscaping</h3><p>Luxury gardens, paving, garden makeovers & outdoor living.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20landscaping">Get Landscaping Quote →</a></div>
+<div class="card"><div class="icon">⚡</div><h3>Electrical</h3><p>Wiring, DB boards, lights, plugs & fault finding.</p><a href="https://wa.me/27670300602?text=Hi%2C%20I%20need%20electrical">Get Electrical Quote →</a></div>
 </div>
 </section>
 
@@ -108,19 +153,20 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <img src="landscaping-1.jpeg">
 <img src="mashobane-work7.pgn.jpeg">
 </div>
-<br>
-<a class="btn" href="work.html">View Full Gallery →</a>
-<a class="btn-green" href="https://wa.me/27670300602?text=Hi%2C%20I%20saw%20your%20work%20and%20I%20want%20the%20same">I Want This Work</a>
+<br><br>
+<center><a class="btn-yellow" href="work.html">View Full Gallery →</a> <a class="btn-green" href="https://wa.me/27670300602?text=Hi%2C%20I%20saw%20your%20work%20and%20I%20want%20the%20same">I Want This Work</a></center>
 </section>
 
-<section class="section" style="background:white">
-<h2>Why Us</h2>
+<section class="why">
+<div class="why-inner">
+<h2 style="text-align:center">Why Us</h2>
 <p class="sub">Why clients trust us and call us back again.</p>
 <div class="why-grid">
 <div class="why-card"><h3>✅ 100% Black Owned</h3><p>Proudly South African, proudly black-owned.</p></div>
 <div class="why-card"><h3>✅ Free Site Visit & Free Quote</h3><p>We come to you, we quote fairly. No hidden costs.</p></div>
 <div class="why-card"><h3>✅ One Team For Everything</h3><p>Plumbing, building, carpentry, steel & landscaping.</p></div>
 <div class="why-card"><h3>✅ Clean, Neat & On Time</h3><p>We respect your home. We clean up, we finish what we start.</p></div>
+</div>
 </div>
 </section>
 
@@ -147,12 +193,12 @@ footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 <button onclick="sendWhatsApp()">Send on WhatsApp</button>
 </div>
 <br>
-<a class="btn" href="work.html">See Our Work →</a>
+<a class="btn-yellow" href="work.html">See Our Work →</a>
 </section>
 
 <footer>
 <img src="mashobane-logo.jng.jpeg" alt="Mashobane Logo"><br>
-<b style="color:white">MASHOBANE FAMILY GROUP (PTY) LTD</b><br>
+<b style="color:#fff">MASHOBANE FAMILY GROUP (PTY) LTD</b><br>
 Building Strong. Building Trust.<br>
 100% Black Owned • Construction • Contracting • Landscaping<br><br>
 <a href="mashobane-family-group.html">Home</a> | <a href="#services">Services</a> | <a href="work.html">Our Work</a> | <a href="#contact">Contact</a><br><br>
