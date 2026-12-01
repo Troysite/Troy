@@ -46,6 +46,17 @@ footer{background:#000;color:#aaa;padding:25px 18px;text-align:center;font-size:
 footer img{height:70px;width:auto;margin-bottom:10px}
 footer a{color:#ffcc00;text-decoration:none;margin:0 8px}
 #chatBtn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border:none;width:62px;height:62px;border-radius:50%;font-size:28px;cursor:pointer;z-index:100}
+/* TALKING ASSISTANT - ADDED ONLY, NOTHING ELSE CHANGED */
+#talkBtn{position:fixed;bottom:95px;right:20px;background:#ffcc00;color:black;border:none;padding:12px 16px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:100;box-shadow:0 3px 10px rgba(0,0,0,0.3)}
+#talkBox{position:fixed;bottom:150px;right:20px;width:300px;max-width:90vw;background:white;border-radius:16px;box-shadow:0 5px 20px rgba(0,0,0,0.3);z-index:101;display:none;overflow:hidden}
+#talkBoxHeader{background:#0a1a2f;color:white;padding:14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
+#talkMessages{padding:12px;height:220px;overflow-y:auto;font-size:14px;line-height:1.5}
+#talkMessages div{margin-bottom:10px;padding:8px 10px;border-radius:10px}
+.botMsg{background:#f4f4f4}
+.userMsg{background:#ffcc00;text-align:right}
+#talkInputRow{display:flex;padding:10px;border-top:1px solid #eee}
+#talkInput{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px}
+#talkSend{background:#25D366;color:white;border:none;padding:10px 14px;border-radius:20px;margin-left:6px;font-weight:bold;cursor:pointer}
 </style>
 </head>
 <body>
@@ -145,6 +156,14 @@ Phone / WhatsApp: 067 030 0602 • Email: info@mashobanefamily.co.za<br>
 © 2026 Mashobane Family Group (Pty) Ltd. All Rights Reserved.
 </footer>
 
+<!-- TALKING ASSISTANT - ADDED ONLY -->
+<button id="talkBtn" onclick="toggleTalk()">🔊 Talk To Us</button>
+<div id="talkBox">
+<div id="talkBoxHeader"><span>🗣️ Mashobane Assistant</span><span onclick="toggleTalk()" style="cursor:pointer">✕</span></div>
+<div id="talkMessages"><div class="botMsg">Hi! Welcome to Mashobane Family Group. I can talk! Ask me about plumbing, building, TV stands, steel, landscaping or electrical. Or tap WhatsApp for a free quote.</div></div>
+<div id="talkInputRow"><input id="talkInput" placeholder="Type here... e.g. I need plumbing"><button id="talkSend" onclick="sendTalk()">Send</button></div>
+</div>
+
 <button id="chatBtn" onclick="window.location.href='https://wa.me/27670300602'">💬</button>
 <script>
 function sendWhatsApp(){
@@ -154,6 +173,45 @@ function sendWhatsApp(){
   var text = "Hi Mashobane, my name is " + name + ". I need: " + service + ". " + msg;
   window.open("https://wa.me/27670300602?text=" + encodeURIComponent(text), "_blank");
 }
+// TALKING ASSISTANT - ADDED ONLY
+function speak(text){
+  if('speechSynthesis' in window){
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.rate = 1; u.pitch = 1;
+    window.speechSynthesis.speak(u);
+  }
+}
+function toggleTalk(){
+  var box = document.getElementById('talkBox');
+  if(box.style.display === 'block'){ box.style.display='none'; window.speechSynthesis.cancel(); }
+  else{
+    box.style.display='block';
+    speak("Hi! Welcome to Mashobane Family Group. How can I help you today? We do plumbing, building, luxury TV stands, steel works, landscaping and electrical. Ask me anything, or WhatsApp us for a free quote.");
+  }
+}
+function sendTalk(){
+  var input = document.getElementById('talkInput');
+  var text = input.value.trim();
+  if(!text) return;
+  var msgs = document.getElementById('talkMessages');
+  msgs.innerHTML += '<div class="userMsg">'+text+'</div>';
+  input.value = '';
+  var low = text.toLowerCase();
+  var reply = "Thank you! For a free quote, WhatsApp us on 067 030 0602. We do plumbing, building, TV stands, steel, landscaping and electrical. What do you need?";
+  if(low.includes("plumb") || low.includes("leak") || low.includes("geyser")) reply = "For plumbing, we fix leaks, geysers and do installations. We offer a free site visit and free quote. WhatsApp us on 067 030 0602 and we will come to you.";
+  else if(low.includes("build") || low.includes("house") || low.includes("renovat")) reply = "For building, we do houses, extensions and renovations, from foundation to finishing. WhatsApp us on 067 030 0602 for a free quote.";
+  else if(low.includes("tv") || low.includes("stand") || low.includes("carp") || low.includes("kitchen") || low.includes("cupboard")) reply = "For luxury TV stands and carpentry, we make custom TV stands, kitchens and cupboards with a premium finish. WhatsApp us on 067 030 0602.";
+  else if(low.includes("steel") || low.includes("gate") || low.includes("burglar")) reply = "For steel works, we make gates, burglar bars and carports. Strong, secure and beautiful. WhatsApp us on 067 030 0602.";
+  else if(low.includes("landscap") || low.includes("garden") || low.includes("paving")) reply = "For landscaping, we do luxury gardens, paving and garden makeovers. WhatsApp us on 067 030 0602 for a free quote.";
+  else if(low.includes("electr") || low.includes("wire") || low.includes("light") || low.includes("plug")) reply = "For electrical, we do wiring, DB boards, lights and fault finding. Safe and compliant. WhatsApp us on 067 030 0602.";
+  else if(low.includes("price") || low.includes("cost") || low.includes("quote")) reply = "Our quotes are free! We do a free site visit, then give you a fair price with no hidden costs. WhatsApp us on 067 030 0602.";
+  else if(low.includes("hi") || low.includes("hello") || low.includes("hey")) reply = "Hello! Welcome to Mashobane Family Group. Building strong, building trust. How can I help you today?";
+  msgs.innerHTML += '<div class="botMsg">'+reply+'</div>';
+  msgs.scrollTop = msgs.scrollHeight;
+  speak(reply);
+}
+document.getElementById('talkInput').addEventListener('keypress', function(e){ if(e.key==='Enter'){ sendTalk(); } });
 </script>
 </body>
 </html>
