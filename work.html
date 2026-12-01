@@ -49,10 +49,15 @@ nav a.active{color:#c9a100}
 .card .icon{width:56px;height:56px;border-radius:14px;background:#fff8d6;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
 .card h3{color:#0a1a2f;margin-bottom:8px}
 .card p{color:#666;font-size:14px;line-height:1.6}
-.cat-label{background:#0a1a2f;color:#fff;padding:13px 18px;border-radius:12px;margin:35px 0 0;text-align:left;font-size:18px;font-weight:800;display:flex;gap:10px;align-items:center}
+.cat-label{background:#0a1a2f;color:#fff;padding:14px 18px;border-radius:12px;margin:35px 0 0;text-align:left;font-size:18px;font-weight:800;display:flex;gap:10px;align-items:center}
 .cat-label span{color:#ffcc00}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
-.gallery img{width:100%;height:260px;object-fit:cover;border-radius:14px;display:block}
+.cat-desc{color:#666;font-size:14px;margin:10px 0 0;line-height:1.6}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.g-item{background:#fff;border:1px solid #eee;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.05)}
+.g-item img{width:100%;height:250px;object-fit:cover;display:block}
+.g-item div{padding:13px 14px}
+.g-item b{color:#0a1a2f;font-size:15px}
+.g-item p{color:#666;font-size:13px;line-height:1.5;margin-top:4px}
 .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
 .why-card{background:#fff;padding:22px;border-radius:16px;border-top:4px solid #ffcc00}
 .why-card .icon{width:44px;height:44px;border-radius:10px;background:#fff8d6;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
@@ -114,10 +119,10 @@ nav{display:none}
 </div>
 </div>
 <div class="hero-right">
-<img src="mashobane-work3.pgn.jpeg" alt="Mashobane Work 3 - Building and Construction">
+<img src="mashobane-work3.pgn.jpeg" alt="Mashobane Work 3 - Luxury TV Stand">
 <div class="hero-card">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a1a2f" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6M9 10h1M14 10h1"/></svg>
-<div><b>Building &amp; Construction</b><p>Strong foundations, clean finish. Built by Mashobane.</p></div>
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a1a2f" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2v4M7 2v4M2 11h20"/></svg>
+<div><b>Luxury TV Stands</b><p>Custom built, premium finish. Made by Mashobane.</p></div>
 </div>
 </div>
 </section>
@@ -157,38 +162,54 @@ nav{display:none}
 
 <section class="section" id="gallery" style="padding-top:10px">
 <h2>Our Work Gallery</h2>
-<p class="sub">Tap WhatsApp below to ask for the same job.</p>
+<p class="sub">Real pictures, grouped by job type. Tap WhatsApp below to ask for the same job.</p>
 
-<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg> <span>Building &amp; Construction</span></div>
-<div class="gallery">
-<img src="mashobane-work3.pgn.jpeg">
-<img src="mashobane-work4.pgn.jpeg">
-</div>
-
+<!-- LUXURY TV STANDS -->
 <div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M17 2v4M7 2v4M2 11h20"/></svg> <span>Luxury TV Stands</span></div>
+<p class="cat-desc">Custom built TV stands - from construction to finished luxury look.</p>
 <div class="gallery">
-<img src="mashobane-work5.pgn.jpeg">
-<img src="mashobane-work6.pgn.jpeg">
+<div class="g-item"><img src="mashobane-work1.pgn.jpeg"><div><b>Work 1 - TV Stand In Progress</b><p>Our team constructing / making the TV stand.</p></div></div>
+<div class="g-item"><img src="mashobane-work2.pgn.jpeg"><div><b>Work 2 - TV Stand Finished</b><p>The outcome of Work 1 - finished TV stand.</p></div></div>
+<div class="g-item"><img src="mashobane-work3.pgn.jpeg"><div><b>Work 3 - Luxury TV Stand</b><p>Premium TV stand - same as homepage background.</p></div></div>
+<div class="g-item"><img src="mashobane-work10.pgn.jpeg.png"><div><b>Work 10 - Luxury TV Stand With LED</b><p>Luxury TV stand with LED lights at the back.</p></div></div>
 </div>
 
-<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M4 21V8l8-5 8 5v13M2 21h20M8 21v-5h8v5"/></svg> <span>Steel Works</span></div>
+<!-- CARPENTRY / WARDROBE / KITCHEN -->
+<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M6 3h12v18H6z"/><path d="M12 3v18M10 12h.01"/></svg> <span>Carpentry - Wardrobe &amp; Kitchen</span></div>
+<p class="cat-desc">Built-in wardrobes and kitchens - neat, modern, made to fit your home.</p>
 <div class="gallery">
-<img src="mashobane-work7.pgn.jpeg">
-<img src="mashobane-work8.pgn.jpeg">
+<div class="g-item"><img src="mashobane-work5.pgn.jpeg"><div><b>Work 5 - Built-In Wardrobe</b><p>Built-in wardrobe, showing ceiling, windows and open doors.</p></div></div>
+<div class="g-item"><img src="mashobane-work6.pgn.jpeg"><div><b>Work 6 - Kitchen</b><p>Kitchen with sink, wall tiles, drawers, cupboards and flat stove.</p></div></div>
 </div>
 
+<!-- BUILDING -->
+<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg> <span>Building &amp; Construction - House</span></div>
+<p class="cat-desc">House build - walls, painting and finishing, strong and clean.</p>
+<div class="gallery">
+<div class="g-item"><img src="mashobane-work4.pgn.jpeg"><div><b>Work 4 - House Build</b><p>House showing steel, garage, walls and painting.</p></div></div>
+</div>
+
+<!-- BATHROOM -->
+<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2z"/><path d="M6 12V5a2 2 0 0 1 4 0"/></svg> <span>Bathroom</span></div>
+<p class="cat-desc">Modern classic bathroom - clean, glittering tiles and built-in cupboards.</p>
+<div class="gallery">
+<div class="g-item"><img src="mashobane-work7.pgn.jpeg"><div><b>Work 7 - Bathroom</b><p>Bathroom with toilet, sink, built-in cupboards and classic glitter tiles on walls.</p></div></div>
+</div>
+
+<!-- OUTSIDE / GARAGE -->
+<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M4 21V8l8-5 8 5v13M2 21h20M8 21v-5h8v5"/></svg> <span>Steel Works - Outside &amp; Garage</span></div>
+<p class="cat-desc">Outside of the house - garage and steel work.</p>
+<div class="gallery">
+<div class="g-item"><img src="mashobane-work8.pgn.jpeg"><div><b>Work 8 - Outside / Garage</b><p>Outside of the house, showing the garage.</p></div></div>
+</div>
+
+<!-- LANDSCAPING - UNCHANGED -->
 <div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M12 21c-4-3-6-6-6-9a6 6 0 1 1 12 0c0 3-2 6-6 9z"/></svg> <span>Landscaping</span></div>
+<p class="cat-desc">Luxury gardens, paving and outdoor living - unchanged, as you said perfect.</p>
 <div class="gallery">
-<img src="landscaping-1.jpeg">
-<img src="landscaping-2.jpeg">
-<img src="landscaping-3.jpeg">
-</div>
-
-<div class="cat-label"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg> <span>Electrical</span></div>
-<div class="gallery">
-<img src="mashobane-work10.pgn.jpeg.png">
-<img src="mashobane-work1.pgn.jpeg">
-<img src="mashobane-work2.pgn.jpeg">
+<div class="g-item"><img src="landscaping-1.jpeg"><div><b>Landscaping 1</b><p>Luxury garden and outdoor living.</p></div></div>
+<div class="g-item"><img src="landscaping-2.jpeg"><div><b>Landscaping 2</b><p>Garden makeover and paving.</p></div></div>
+<div class="g-item"><img src="landscaping-3.jpeg"><div><b>Landscaping 3</b><p>Clean, neat outdoor space.</p></div></div>
 </div>
 
 <br><br>
