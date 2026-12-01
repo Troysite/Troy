@@ -65,6 +65,11 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 .foot p{font-size:14px}
 .bottom{max-width:1080px;margin:30px auto 0;border-top:1px solid #26333F;padding-top:16px;text-align:center;font-size:12px}
 .bottom a{color:#9ED4DD;text-decoration:none;font-weight:700}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
 @media(max-width:900px){.logo-img{height:68px;max-width:190px}.logo-text b{font-size:19px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:4px}.cards,.gallery,.trust,.foot,.about,.services-grid{grid-template-columns:1fr}.hero h1{font-size:33px}.hero-btns{flex-direction:column}.btn-3d{width:100%}}
 </style>
 </head>
@@ -92,31 +97,31 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 </div>
 <p class="hero-meta">Athlone, Cape Town, 7760 • Open 7:00 am – 6:00 pm • Trusted Local Team</p>
 </section>
-<section class="section" id="services">
+<section class="section reveal" id="services">
 <span class="eyebrow">What We Do</span>
 <h2>Complete Home Maintenance.<br>No Stress For You.</h2>
 <p class="sub">One team. From first inspection to final clean. You relax, we deliver a perfect finish.</p>
 <div class="cards">
-<div class="card"><div class="card-icon">PAINT</div><h3>Painting</h3><p>Interior and exterior painting. Neat lines, clean finish, no mess left behind. Lounge, bedroom, kitchen and full house.</p></div>
-<div class="card"><div class="card-icon">REPAIR</div><h3>Repairs & Maintenance</h3><p>Cracks, damp, ceilings, doors, plumbing touch-ups and general home repairs — fixed properly, first time.</p></div>
-<div class="card"><div class="card-icon">RENO</div><h3>Renovation</h3><p>Bathroom, kitchen and full home renovation. We manage everything so you can enjoy your new space.</p></div>
+<div class="card reveal reveal-delay-1"><div class="card-icon">PAINT</div><h3>Painting</h3><p>Interior and exterior painting. Neat lines, clean finish, no mess left behind. Lounge, bedroom, kitchen and full house.</p></div>
+<div class="card reveal reveal-delay-2"><div class="card-icon">REPAIR</div><h3>Repairs & Maintenance</h3><p>Cracks, damp, ceilings, doors, plumbing touch-ups and general home repairs — fixed properly, first time.</p></div>
+<div class="card reveal reveal-delay-3"><div class="card-icon">RENO</div><h3>Renovation</h3><p>Bathroom, kitchen and full home renovation. We manage everything so you can enjoy your new space.</p></div>
 </div>
-<div class="trust" style="margin-top:22px"><div><b>100%</b><span>Precision & Care</span></div><div><b>Free</b><span>Quote, No Obligation</span></div><div><b>7am – 6pm</b><span>Open Daily</span></div><div><b>Start to Finish</b><span>We Handle Everything</span></div></div>
+<div class="trust reveal" style="margin-top:22px"><div><b>100%</b><span>Precision & Care</span></div><div><b>Free</b><span>Quote, No Obligation</span></div><div><b>7am – 6pm</b><span>Open Daily</span></div><div><b>Start to Finish</b><span>We Handle Everything</span></div></div>
 </section>
-<section class="section" id="work">
+<section class="section reveal" id="work">
 <span class="eyebrow">Our Work</span>
 <h2>Recent Projects — MJ Home Maintenance</h2>
 <p class="sub">Real work by MJ Home Maintenance. From preparation to perfect finish.</p>
 <div class="gallery">
-<figure><img src="project 1.jpg" alt="MJ Home Maintenance work 1"><figcaption>Project 1 — Driveway Preparation<span>Compaction & Leveling — Solid Base</span></figcaption></figure>
-<figure><img src="project 2.jpg" alt="MJ Home Maintenance work 2"><figcaption>Project 2 — Finished Driveway<span>Clean, Strong & Neat Finish</span></figcaption></figure>
-<figure><img src="project 3.jpg" alt="MJ Home Maintenance work 3"><figcaption>Project 3 — Herringbone Walkway<span>Perfect Pattern & Edging</span></figcaption></figure>
-<figure><img src="project 4.jpg" alt="MJ Home Maintenance work 4"><figcaption>Project 4 — Paving In Progress<span>Precision Laying By Hand</span></figcaption></figure>
-<figure><img src="project 5.jpg" alt="MJ Home Maintenance work 5"><figcaption>Project 5 — Base Preparation<span>Level Sand Base For Lasting Paving</span></figcaption></figure>
-<figure><img src="project 6.jpg" alt="MJ Home Maintenance work 6"><figcaption>Project 6 — Paving & Brickwork<span>Neat Work Around Walls & Edges</span></figcaption></figure>
+<figure class="reveal reveal-delay-1"><img src="project 1.jpg" alt="MJ Home Maintenance work 1"><figcaption>Project 1 — Driveway Preparation<span>Compaction & Leveling — Solid Base</span></figcaption></figure>
+<figure class="reveal reveal-delay-2"><img src="project 2.jpg" alt="MJ Home Maintenance work 2"><figcaption>Project 2 — Finished Driveway<span>Clean, Strong & Neat Finish</span></figcaption></figure>
+<figure class="reveal reveal-delay-1"><img src="project 3.jpg" alt="MJ Home Maintenance work 3"><figcaption>Project 3 — Herringbone Walkway<span>Perfect Pattern & Edging</span></figcaption></figure>
+<figure class="reveal reveal-delay-2"><img src="project 4.jpg" alt="MJ Home Maintenance work 4"><figcaption>Project 4 — Paving In Progress<span>Precision Laying By Hand</span></figcaption></figure>
+<figure class="reveal reveal-delay-1"><img src="project 5.jpg" alt="MJ Home Maintenance work 5"><figcaption>Project 5 — Base Preparation<span>Level Sand Base For Lasting Paving</span></figcaption></figure>
+<figure class="reveal reveal-delay-2"><img src="project 6.jpg" alt="MJ Home Maintenance work 6"><figcaption>Project 6 — Paving & Brickwork<span>Neat Work Around Walls & Edges</span></figcaption></figure>
 </div>
 </section>
-<section class="section" id="quote">
+<section class="section reveal" id="quote">
 <span class="eyebrow">Get A Free Quote</span>
 <h2>Request Your Free Quote</h2>
 <p class="sub">Fill in this form. Choose the services you want. It will open WhatsApp with everything already written — just press Send.</p>
@@ -159,7 +164,7 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 </form>
 </div>
 </section>
-<section class="section" id="about">
+<section class="section reveal" id="about">
 <div class="about">
 <div><span class="eyebrow">About Us</span><h2>MJ Home Maintenance</h2><p style="color:#5E6B76;margin-top:10px">Whether you are painting, repairing or renovating, our team ensures your work is done perfectly, with precision and care. We handle everything from start to finish, so you can sit back and enjoy your beautiful new space without any stress.</p><p style="margin-top:12px;font-weight:700">Call MJ Home Maintenance to get a free quote today.</p><p style="margin-top:10px;color:#5E6B76">Athlone, Cape Town, 7760, South Africa</p></div>
 <div class="about-box"><p style="font-size:11px;letter-spacing:2.5px;color:#9ED4DD;font-weight:700">CALL US TODAY</p><h3>073 385 8300</h3><p style="font-size:13px;color:#CDE3E8;margin:8px 0 18px">Open Now • 7:00 am – 6:00 pm<br>Athlone, Cape Town</p><a class="btn-3d btn-blue" href="tel:+27733858300" style="width:100%">CALL NOW</a><a class="btn-3d btn-teal" href="https://wa.me/27733858300" target="_blank" style="width:100%;margin-top:14px">WHATSAPP</a></div>
@@ -196,6 +201,14 @@ msg+="Services Needed: "+services.join(", ")+"%0A";
 msg+="Details: "+details;
 window.open("https://wa.me/27733858300?text="+encodeURIComponent(decodeURIComponent(msg)),"_blank");
 }
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
 </body>
 </html>
