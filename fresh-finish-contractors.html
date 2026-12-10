@@ -62,7 +62,6 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<!-- HERO - BACK TO ORIGINAL -->
 <section class="relative bg-[#0A1E3C] rounded-[24px] mx-3 md:mx-6 mt-3 overflow-hidden reveal">
 <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
 <div class="absolute inset-0 bg-gradient-to-r from-[#0A1E3C] via-[#0A1E3C]/80 to-transparent"></div>
@@ -79,6 +78,17 @@ html{scroll-behavior:smooth}
 <div class="relative bg-[#7ED321] text-[#0A1E3C] px-8 md:px-14 py-3.5 flex justify-between text-[11px] font-black tracking-wide"><span>QUALITY WORKMANSHIP</span><span>ON TIME, EVERY TIME</span><span class="hidden md:block">NO HIDDEN COSTS</span></div>
 </section>
 
+<!-- ANIMATED RUNNING NUMBERS -->
+<div class="mx-3 md:mx-6 mt-4 bg-white border border-slate-100 rounded-[24px] p-6 md:p-8 shadow-sm reveal">
+<div class="text-center"><div class="lime-text text-[10px] font-black tracking-[0.3em]">OUR NUMBERS SPEAK FOR US</div><h2 class="serif font-black text-[20px] md:text-[24px] mt-1">Trusted. Proven. Finished.</h2></div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-6 text-center">
+<div><div class="serif font-black text-[32px] md:text-[38px] leading-none text-[#0A1E3C]"><span class="counter" data-target="100">0</span><span class="lime-text">+</span></div><div class="text-[11px] text-slate-500 font-semibold mt-2 tracking-wide">PROJECTS COMPLETED</div><div class="w-8 h-[3px] lime mx-auto mt-2 rounded-full"></div></div>
+<div><div class="serif font-black text-[32px] md:text-[38px] leading-none text-[#0A1E3C]"><span class="counter" data-target="120">0</span><span class="lime-text">+</span></div><div class="text-[11px] text-slate-500 font-semibold mt-2 tracking-wide">HAPPY CLIENTS</div><div class="w-8 h-[3px] lime mx-auto mt-2 rounded-full"></div></div>
+<div><div class="serif font-black text-[32px] md:text-[38px] leading-none text-[#0A1E3C]"><span class="counter" data-target="5">0</span><span class="lime-text">+</span></div><div class="text-[11px] text-slate-500 font-semibold mt-2 tracking-wide">YEARS EXPERIENCE</div><div class="w-8 h-[3px] lime mx-auto mt-2 rounded-full"></div></div>
+<div><div class="serif font-black text-[32px] md:text-[38px] leading-none text-[#0A1E3C]"><span class="counter" data-target="98">0</span><span class="lime-text">%</span></div><div class="text-[11px] text-slate-500 font-semibold mt-2 tracking-wide">CLIENT SATISFACTION</div><div class="w-8 h-[3px] lime mx-auto mt-2 rounded-full"></div></div>
+</div>
+</div>
+
 <div class="px-4 md:px-10 mt-5 flex gap-2 overflow-x-auto no-scrollbar">
 <button onclick="filterShop('all',this)" class="filter-btn active whitespace-nowrap bg-[#F7F9FC] border px-4 py-2 rounded-full text-[12px] font-bold">All Services</button>
 <button onclick="filterShop('painting',this)" class="filter-btn whitespace-nowrap bg-[#F7F9FC] border px-4 py-2 rounded-full text-[12px] font-bold">Painting</button>
@@ -90,39 +100,31 @@ html{scroll-behavior:smooth}
 
 <div id="services" class="px-4 md:px-10 mt-5 scroll-mt-28">
 <div class="flex justify-between items-end"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">OUR SERVICES</div><h2 class="serif font-black text-[24px]">What We Do Best</h2></div><span class="text-[11px] text-slate-500 font-medium">6 services • Phoenix, KZN</span></div>
-
 <div id="shopGrid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 mt-4">
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="painting" data-name="interior painting">
 <div class="relative"><span class="badge bg-[#7ED321] text-[#0A1E3C]">MOST POPULAR</span><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (124)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Interior Painting - Full House</div><div class="text-[11px] text-slate-500 mt-1">Walls, ceilings, prep + 2 coats. Premium paint.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Interior Painting')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="tiling" data-name="tiling wall floor">
 <div class="relative"><span class="badge bg-[#0A1E3C] text-white">TRUSTED</span><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (98)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">TILING</div><div class="font-black text-[14px] mt-1 leading-tight">Tiling - Wall & Floor</div><div class="text-[11px] text-slate-500 mt-1">Bathroom, kitchen, floors. Clean grout finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Tiling - Wall & Floor')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="ceiling" data-name="drywall ceiling">
 <div class="relative"><span class="badge bg-white text-[#0A1E3C] shadow">NEW</span><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 4.9 (76)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">CEILING</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Ceiling - Modern</div><div class="text-[11px] text-slate-500 mt-1">Smooth, sleek, with LED-ready design.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Drywall Ceiling')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="partition" data-name="drywall partitions office">
 <div class="relative"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (64)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PARTITIONS</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Partitions - Office / Home</div><div class="text-[11px] text-slate-500 mt-1">Split rooms, offices. Sound-proof option.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Drywall Partitions')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="painting" data-name="exterior painting waterproof">
 <div class="relative"><span class="badge bg-[#7ED321] text-[#0A1E3C]">IN DEMAND</span><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 4.9 (112)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Exterior Painting + Waterproof</div><div class="text-[11px] text-slate-500 mt-1">Weather-proof, long-lasting finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Exterior Painting')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
-
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="reno" data-name="full renovation package">
 <div class="relative"><span class="badge bg-[#0A1E3C] text-white">FULL PACKAGE</span><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (89)</span></div>
 <div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">RENOVATION</div><div class="font-black text-[14px] mt-1 leading-tight">Full Renovation Package</div><div class="text-[11px] text-slate-500 mt-1">Paint + Tile + Ceiling. One team, one finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ Available &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Full Renovation Package')" class="w-full mt-3 lime text-[#0A1E3C] py-3 rounded-full font-black text-[11px] tracking-wide">GET PACKAGE DEAL →</button></div>
 </div>
-
 </div>
 </div>
 
@@ -221,6 +223,26 @@ item.style.display=item.dataset.name.includes(val)?'block':'none';
 }
 const observer=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')})},{threshold:0.1});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// RUNNING NUMBERS - COUNT UP FROM 0
+function animateCounter(el){
+let target=+el.getAttribute('data-target');
+let count=0;
+let step=Math.ceil(target/60);
+let timer=setInterval(()=>{
+count+=step;
+if(count>=target){count=target;clearInterval(timer)}
+el.innerText=count;
+},25);
+}
+const counterObserver=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+animateCounter(entry.target);
+counterObserver.unobserve(entry.target);
+}
+});
+},{threshold:0.5});
+document.querySelectorAll('.counter').forEach(c=>counterObserver.observe(c));
 </script>
 </body>
 </html>
