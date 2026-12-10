@@ -1,212 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fresh Finish Contractors | We Finish Spaces. You Love Them.</title>
+<link rel="icon" href="fresh finish logo.jpeg">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  body{font-family:Inter,sans-serif;background:#F7F9FC;color:#0A1E3C}
-  .serif{font-family:Montserrat,sans-serif}
-  .navy{background:#0A1E3C} .lime{background:#7ED321} .lime-text{color:#7ED321}
-  .card{transition:.3s} .card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(10,30,60,.12)}
-  input,select,textarea:focus{border-color:#7ED321!important;box-shadow:0 0 0 3px rgba(126,211,33,.15)}
-  html{scroll-behavior:smooth}
-  #mobileMenu{display:none} #mobileMenu.open{display:block}
-  /* SLIDE-IN ANIMATION */
-  .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}
-  .reveal.visible{opacity:1;transform:translateY(0)}
-  .reveal-left{opacity:0;transform:translateX(-30px);transition:all .8s ease}
-  .reveal-left.visible{opacity:1;transform:translateX(0)}
-  .reveal-right{opacity:0;transform:translateX(30px);transition:all .8s ease}
-  .reveal-right.visible{opacity:1;transform:translateX(0)}
-  .icon-box{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#0A1E3C,#1a3a5f);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(10,30,60,.25)}
-  .icon-box-lime{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#7ED321,#5cb812);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 16px rgba(126,211,33,.35);flex-shrink:0}
-  .project-img{transition:.4s} .project-img:hover{transform:scale(1.03)}
+body{font-family:Inter,sans-serif;background:#F7F9FC;color:#0A1E3C}
+.serif{font-family:Montserrat,sans-serif}
+.navy{background:#0A1E3C}.lime{background:#7ED321}.lime-text{color:#7ED321}
+.card{transition:.3s}.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(10,30,60,.12)}
+input,select,textarea:focus{border-color:#7ED321!important;box-shadow:0 0 0 3px rgba(126,211,33,.15)}
+html{scroll-behavior:smooth}
+#mobileMenu{display:none}#mobileMenu.open{display:block}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+.icon-box{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#0A1E3C,#1a3a5f);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(10,30,60,.25)}
+.icon-box-lime{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#7ED321,#5cb812);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 16px rgba(126,211,33,.35);flex-shrink:0}
+.project-img{transition:.4s}.project-img:hover{transform:scale(1.03)}
 </style>
 </head>
 <body class="max-w-[520px] mx-auto bg-white shadow-2xl md:max-w-[1100px]" id="home">
 
-<!-- TOP BAR -->
 <div class="navy text-white flex justify-between items-center px-6 py-3 text-[10px] md:px-10">
-  <span class="tracking-[0.18em] font-medium">RESIDENTIAL & COMMERCIAL • SA WIDE</span>
-  <span class="lime-text font-bold hidden sm:block">QUALITY THAT LASTS</span>
-  <span class="font-semibold">062 435 8878</span>
+<span class="tracking-[0.18em] font-medium">RESIDENTIAL & COMMERCIAL • SA WIDE</span>
+<span class="lime-text font-bold hidden sm:block">QUALITY THAT LASTS</span>
+<span class="font-semibold">062 435 8878</span>
 </div>
 
-<!-- HEADER -->
-<header class="px-6 py-4 md:px-10 flex justify-between items-center sticky top-0 bg-white/95 backdrop-blur z-50 border-b border-slate-100">
-  <a href="#home" class="flex items-center gap-3">
-    <div class="w-11 h-11 navy rounded-[12px] flex items-center justify-center shadow-lg">
-      <span class="serif font-black text-white text-[22px] leading-none">F<span class="lime-text">.</span></span>
-    </div>
-    <div class="leading-none">
-      <div class="serif font-black text-[19px] tracking-tight leading-[0.9]">FRESH<br><span class="text-[#7ED321]">FINISH</span></div>
-      <div class="text-[8px] tracking-[0.32em] font-bold mt-1 text-slate-500">CONTRACTORS</div>
-    </div>
-  </a>
-  <nav class="hidden md:flex gap-7 text-[13px] font-semibold text-slate-600 items-center">
-    <a href="#home" class="hover:text-[#0A1E3C]">Home</a>
-    <a href="#services" class="hover:text-[#0A1E3C]">Services</a>
-    <a href="#why" class="hover:text-[#0A1E3C]">Why Us</a>
-    <a href="#projects" class="hover:text-[#0A1E3C]">Projects</a>
-    <a href="#quote" class="hover:text-[#0A1E3C]">Contact</a>
-  </nav>
-  <div class="flex items-center gap-2">
-    <a href="#quote" class="lime text-[#0A1E3C] font-black text-[11px] px-6 py-3 rounded-full shadow-lg">GET FREE QUOTE →</a>
-    <button onclick="toggleMenu()" class="md:hidden navy w-10 h-10 rounded-full text-white font-black text-[18px]">☰</button>
-  </div>
+<header class="px-6 py-3 md:px-10 flex justify-between items-center sticky top-0 bg-white/95 backdrop-blur z-50 border-b border-slate-100">
+<a href="#home" class="flex items-center gap-2">
+<img src="fresh finish logo.jpeg" alt="Fresh Finish Contractors Logo" class="w-[50px] h-[50px] object-contain">
+<div class="leading-none"><div class="serif font-black text-[18px] tracking-tight leading-[0.9]">FRESH<br><span class="text-[#7ED321]">FINISH</span></div><div class="text-[8px] tracking-[0.32em] font-bold mt-1 text-slate-500">CONTRACTORS</div></div>
+</a>
+<nav class="hidden md:flex gap-6 text-[13px] font-semibold text-slate-600 items-center">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#projects">Projects</a><a href="#quote">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<a href="#quote" class="lime text-[#0A1E3C] font-black text-[11px] px-6 py-2.5 rounded-full shadow-lg">GET FREE QUOTE →</a>
+<button onclick="toggleMenu()" class="md:hidden navy w-9 h-9 rounded-full text-white font-black text-[16px]">☰</button>
+</div>
 </header>
 
-<!-- MOBILE MENU -->
-<div id="mobileMenu" class="bg-white border-b border-slate-100 px-6 py-4 md:hidden sticky top-[72px] z-40 shadow-lg">
-  <div class="grid gap-1 text-[14px] font-semibold">
-    <a href="#home" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Home</a>
-    <a href="#services" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Services</a>
-    <a href="#why" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Why Us</a>
-    <a href="#projects" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Projects</a>
-    <a href="#quote" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Contact / Get Quote</a>
-  </div>
+<div id="mobileMenu" class="bg-white border-b border-slate-100 px-6 py-4 md:hidden sticky top-[60px] z-40 shadow-lg">
+<div class="grid gap-1 text-[14px] font-semibold">
+<a href="#home" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Home</a>
+<a href="#services" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Services</a>
+<a href="#why" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Why Us</a>
+<a href="#projects" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Projects</a>
+<a href="#quote" onclick="toggleMenu()" class="py-2.5 px-3 rounded-lg hover:bg-slate-50">Contact / Get Quote</a>
+</div>
 </div>
 
-<!-- HERO -->
 <section class="relative bg-[#0A1E3C] rounded-[28px] mx-3 md:mx-6 mt-3 overflow-hidden reveal">
-  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
-  <div class="absolute inset-0 bg-gradient-to-r from-[#0A1E3C] via-[#0A1E3C]/80 to-transparent"></div>
-  <div class="relative p-8 md:p-14 pt-12 pb-10 md:max-w-[650px]">
-    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white text-[9px] tracking-[0.25em] px-4 py-2 rounded-full mb-5 font-semibold">
-      <span class="w-2 h-2 lime rounded-full"></span> PROFESSIONAL FINISHES • SUPERIOR QUALITY
-    </div>
-    <h1 class="serif text-[42px] md:text-[64px] font-black leading-[0.92] text-white">WE FINISH<br>SPACES.<br><span class="text-[#7ED321]">YOU LOVE</span><br>THEM.</h1>
-    <p class="text-white/80 text-[14px] md:text-[16px] mt-5 leading-relaxed max-w-[420px]">On time, every time. Painting, tiling, drywall ceilings & partitions for homes & businesses — finished to perfection.</p>
-    <div class="flex flex-col sm:flex-row gap-3 mt-8">
-      <a href="https://wa.me/27624358878?text=Hi%20Fresh%20Finish!%20I%20need%20a%20quote%20from%20your%20website" class="lime text-[#0A1E3C] flex-1 text-center py-4 px-6 rounded-full font-black text-[12px]">WHATSAPP 062 435 8878</a>
-      <a href="tel:+27624358878" class="bg-white text-[#0A1E3C] py-4 px-6 rounded-full font-black text-[12px] text-center">CALL NOW</a>
-    </div>
-    <div class="flex gap-6 mt-6 text-white/70 text-[11px] font-medium">
-      <span>100+ Projects Done</span><span>5-Star Rated</span><span>Free Quote</span>
-    </div>
-  </div>
-  <div class="relative bg-[#7ED321] text-[#0A1E3C] px-8 md:px-14 py-3.5 flex justify-between text-[11px] font-black tracking-wide">
-    <span>QUALITY WORKMANSHIP</span><span>ON TIME, EVERY TIME</span><span class="hidden md:block">NO HIDDEN COSTS</span>
-  </div>
+<img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
+<div class="absolute inset-0 bg-gradient-to-r from-[#0A1E3C] via-[#0A1E3C]/80 to-transparent"></div>
+<div class="relative p-8 md:p-14 pt-12 pb-10 md:max-w-[650px]">
+<div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white text-[9px] tracking-[0.25em] px-4 py-2 rounded-full mb-5 font-semibold"><span class="w-2 h-2 lime rounded-full"></span> PROFESSIONAL FINISHES • SUPERIOR QUALITY</div>
+<h1 class="serif text-[42px] md:text-[64px] font-black leading-[0.92] text-white">WE FINISH<br>SPACES.<br><span class="text-[#7ED321]">YOU LOVE</span><br>THEM.</h1>
+<p class="text-white/80 text-[14px] md:text-[16px] mt-5 leading-relaxed max-w-[420px]">On time, every time. Painting, tiling, drywall ceilings & partitions for homes & businesses — finished to perfection.</p>
+<div class="flex flex-col sm:flex-row gap-3 mt-8">
+<a href="https://wa.me/27624358878?text=Hi%20Fresh%20Finish!%20I%20need%20a%20quote" class="lime text-[#0A1E3C] flex-1 text-center py-4 px-6 rounded-full font-black text-[12px]">WHATSAPP 062 435 8878</a>
+<a href="tel:+27624358878" class="bg-white text-[#0A1E3C] py-4 px-6 rounded-full font-black text-[12px] text-center">CALL NOW</a>
+</div>
+<div class="flex gap-6 mt-6 text-white/70 text-[11px] font-medium"><span>100+ Projects Done</span><span>5-Star Rated</span><span>Free Quote</span></div>
+</div>
+<div class="relative bg-[#7ED321] text-[#0A1E3C] px-8 md:px-14 py-3.5 flex justify-between text-[11px] font-black tracking-wide"><span>QUALITY WORKMANSHIP</span><span>ON TIME, EVERY TIME</span><span class="hidden md:block">NO HIDDEN COSTS</span></div>
 </section>
 
-<!-- TRUST BAR -->
 <div class="px-6 md:px-10 py-6 flex justify-between text-center reveal">
-  <div><div class="serif font-black text-[20px]">100+</div><div class="text-[10px] text-slate-500 tracking-wide">PROJECTS DONE</div></div>
-  <div><div class="serif font-black text-[20px]">5.0 ★</div><div class="text-[10px] text-slate-500 tracking-wide">CLIENT RATING</div></div>
-  <div><div class="serif font-black text-[20px]">10 Min</div><div class="text-[10px] text-slate-500 tracking-wide">REPLY TIME</div></div>
-  <div><div class="serif font-black text-[20px]">SA Wide</div><div class="text-[10px] text-slate-500 tracking-wide">WE TRAVEL</div></div>
+<div><div class="serif font-black text-[20px]">100+</div><div class="text-[10px] text-slate-500">PROJECTS DONE</div></div>
+<div><div class="serif font-black text-[20px]">5.0 ★</div><div class="text-[10px] text-slate-500">CLIENT RATING</div></div>
+<div><div class="serif font-black text-[20px]">10 Min</div><div class="text-[10px] text-slate-500">REPLY TIME</div></div>
+<div><div class="serif font-black text-[20px]">SA Wide</div><div class="text-[10px] text-slate-500">WE TRAVEL</div></div>
 </div>
 
-<!-- SERVICES - NO EMOJIS, PRO SVG ICONS -->
 <div id="services" class="px-3 md:px-6 grid grid-cols-2 md:grid-cols-4 gap-3 scroll-mt-24">
-  <div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal">
-    <div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20c4-1 6-4 8-8l4-4 4 4-4 4c-4 2-7 4-12 4z" fill="#7ED321"/><path d="M14 4l6 6" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></div>
-    <div class="font-black text-[13px] mt-4 tracking-wide">PAINTING</div>
-    <div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Interior & exterior painting with a flawless, lasting finish.</div>
-    <div class="lime-text text-[11px] font-bold mt-3">From R45 / m² →</div>
-  </div>
-  <div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal">
-    <div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1" fill="#7ED321"/><rect x="13" y="3" width="8" height="8" rx="1" fill="white"/><rect x="3" y="13" width="8" height="8" rx="1" fill="white"/><rect x="13" y="13" width="8" height="8" rx="1" fill="#7ED321"/></svg></div>
-    <div class="font-black text-[13px] mt-4 tracking-wide">TILING</div>
-    <div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Wall & floor tiling with precision, style & clean grouting.</div>
-    <div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div>
-  </div>
-  <div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal">
-    <div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 18h6v3H9zM12 3a6 6 0 00-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0012 3z" fill="#7ED321"/><circle cx="12" cy="10" r="2" fill="white"/></svg></div>
-    <div class="font-black text-[13px] mt-4 tracking-wide">DRYWALL CEILING</div>
-    <div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Sleek, smooth ceilings designed for any space. Modern look.</div>
-    <div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div>
-  </div>
-  <div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal">
-    <div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V7l7-4 7 4v14" stroke="#7ED321" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18" stroke="white" stroke-width="1.5"/></svg></div>
-    <div class="font-black text-[13px] mt-4 tracking-wide">DRYWALL PARTITIONS</div>
-    <div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Strong, stylish & reliable partitions built to fit perfectly.</div>
-    <div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div>
-  </div>
+<div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal"><div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20c4-1 6-4 8-8l4-4 4 4-4 4c-4 2-7 4-12 4z" fill="#7ED321"/><path d="M14 4l6 6" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></div><div class="font-black text-[13px] mt-4">PAINTING</div><div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Interior & exterior painting with a flawless, lasting finish.</div><div class="lime-text text-[11px] font-bold mt-3">From R45 / m² →</div></div>
+<div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal"><div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1" fill="#7ED321"/><rect x="13" y="3" width="8" height="8" rx="1" fill="white"/><rect x="3" y="13" width="8" height="8" rx="1" fill="white"/><rect x="13" y="13" width="8" height="8" rx="1" fill="#7ED321"/></svg></div><div class="font-black text-[13px] mt-4">TILING</div><div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Wall & floor tiling with precision, style & clean grouting.</div><div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div></div>
+<div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal"><div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 18h6v3H9zM12 3a6 6 0 00-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0012 3z" fill="#7ED321"/><circle cx="12" cy="10" r="2" fill="white"/></svg></div><div class="font-black text-[13px] mt-4">DRYWALL CEILING</div><div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Sleek, smooth ceilings designed for any space. Modern look.</div><div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div></div>
+<div class="card bg-[#F7F9FC] rounded-[22px] p-6 border border-[#0A1E3C]/5 reveal"><div class="icon-box"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V7l7-4 7 4v14" stroke="#7ED321" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18" stroke="white" stroke-width="1.5"/></svg></div><div class="font-black text-[13px] mt-4">DRYWALL PARTITIONS</div><div class="text-[11px] text-[#5A6D8A] mt-1.5 leading-relaxed">Strong, stylish & reliable partitions built to fit perfectly.</div><div class="lime-text text-[11px] font-bold mt-3">Get Quote →</div></div>
 </div>
 
-<!-- WHY US - PRO ICONS -->
 <div id="why" class="navy mx-3 md:mx-6 rounded-[28px] mt-4 p-7 md:p-10 scroll-mt-24 reveal">
-  <div class="text-center">
-    <div class="lime-text text-[10px] tracking-[0.3em] font-black">WHY FRESH FINISH?</div>
-    <h2 class="serif text-white font-black text-[22px] md:text-[28px] mt-2">Built On Quality. Finished With Pride.</h2>
-  </div>
-  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
-    <div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#0A1E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">QUALITY WORKMANSHIP</div><div class="text-white/50 text-[11px] mt-1 leading-relaxed">We don't cut corners. We build quality that lasts.</div></div>
-    <div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0A1E3C" stroke-width="2.5"/><path d="M12 7v5l3 2" stroke="#0A1E3C" stroke-width="2.5" stroke-linecap="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">ON TIME DELIVERY</div><div class="text-white/50 text-[11px] mt-1 leading-relaxed">We respect your time and your deadlines. Always.</div></div>
-    <div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 3-3 9-3-9 3-3zM5 20h14" stroke="#0A1E3C" stroke-width="2" stroke-linecap="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">PROFESSIONAL TEAM</div><div class="text-white/50 text-[11px] mt-1 leading-relaxed">Skilled, experienced and dependable team.</div></div>
-    <div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z" fill="#0A1E3C"/></svg></div><div class="text-white font-bold text-[12px] mt-3">CUSTOMER SATISFACTION</div><div class="text-white/50 text-[11px] mt-1 leading-relaxed">Your satisfaction is our top priority. Guaranteed.</div></div>
-  </div>
+<div class="text-center"><div class="lime-text text-[10px] tracking-[0.3em] font-black">WHY FRESH FINISH?</div><h2 class="serif text-white font-black text-[22px] md:text-[28px] mt-2">Built On Quality. Finished With Pride.</h2></div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
+<div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#0A1E3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">QUALITY WORKMANSHIP</div><div class="text-white/50 text-[11px] mt-1">We don't cut corners. We build quality that lasts.</div></div>
+<div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0A1E3C" stroke-width="2.5"/><path d="M12 7v5l3 2" stroke="#0A1E3C" stroke-width="2.5" stroke-linecap="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">ON TIME DELIVERY</div><div class="text-white/50 text-[11px] mt-1">We respect your time and your deadlines. Always.</div></div>
+<div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 3-3 9-3-9 3-3zM5 20h14" stroke="#0A1E3C" stroke-width="2" stroke-linecap="round"/></svg></div><div class="text-white font-bold text-[12px] mt-3">PROFESSIONAL TEAM</div><div class="text-white/50 text-[11px] mt-1">Skilled, experienced and dependable team.</div></div>
+<div><div class="icon-box-lime"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z" fill="#0A1E3C"/></svg></div><div class="text-white font-bold text-[12px] mt-3">CUSTOMER SATISFACTION</div><div class="text-white/50 text-[11px] mt-1">Your satisfaction is our top priority. Guaranteed.</div></div>
+</div>
 </div>
 
-<!-- PROJECTS - MORE PROJECTS, HD IMAGES -->
 <div id="projects" class="px-6 md:px-10 mt-8 scroll-mt-24">
-  <div class="flex justify-between items-end reveal"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">OUR WORK</div><h2 class="serif font-black text-[24px] mt-1">Recent Projects</h2><p class="text-[12px] text-slate-500 mt-1">Real finishes. Real homes. Real businesses.</p></div><span class="text-[10px] bg-[#0A1E3C] text-white px-3 py-1.5 rounded-full font-bold">BEFORE → AFTER</span></div>
-  <div class="grid grid-cols-3 gap-2 md:gap-3 mt-4">
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PAINTING • PRETORIA</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">FULL FINISH • JHB</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">INTERIOR • CENTURION</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">TILING • MAMELODI</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">CEILING • SOSHANGUVE</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PARTITION • MIDRAND</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PAINTING • SANDTON</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">RENOVATION • ATTERIDGEVILLE</span></div>
-    <div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">FINISH • GAUTENG</span></div>
-  </div>
-  <div class="bg-[#F7F9FC] rounded-[18px] p-5 mt-4 flex items-start gap-3 reveal">
-    <div class="text-[13px] font-black lime-text text-[22px] leading-none">★★★★★</div>
-    <div><div class="text-[13px] font-bold">"They transformed our house completely. Clean, fast and professional."</div><div class="text-[11px] text-slate-500 mt-1">— Happy Client, Pretoria</div></div>
-  </div>
-  <a href="#quote" class="block text-center mt-4 bg-[#0A1E3C] text-white py-4 rounded-full font-black text-[12px] tracking-wide reveal">WANT THIS FOR YOUR SPACE? GET FREE QUOTE →</a>
+<div class="flex justify-between items-end reveal"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">OUR WORK</div><h2 class="serif font-black text-[24px] mt-1">Recent Projects</h2><p class="text-[12px] text-slate-500 mt-1">Real finishes. Real homes. Real businesses.</p></div><span class="text-[10px] bg-[#0A1E3C] text-white px-3 py-1.5 rounded-full font-bold">BEFORE → AFTER</span></div>
+<div class="grid grid-cols-3 gap-2 md:gap-3 mt-4">
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PAINTING • PRETORIA</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">FULL FINISH • JHB</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">INTERIOR • CENTURION</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">TILING • MAMELODI</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">CEILING • SOSHANGUVE</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PARTITION • MIDRAND</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">PAINTING • SANDTON</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">RENOVATION • ATTERIDGEVILLE</span></div>
+<div class="relative overflow-hidden rounded-[16px] reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" class="project-img h-28 md:h-48 w-full object-cover"><span class="absolute bottom-2 left-2 bg-black/60 text-white text-[9px] px-2 py-1 rounded-full font-bold">FINISH • GAUTENG</span></div>
+</div>
+<div class="bg-[#F7F9FC] rounded-[18px] p-5 mt-4 flex items-start gap-3 reveal"><div class="font-black lime-text text-[22px] leading-none">★★★★★</div><div><div class="text-[13px] font-bold">"They transformed our house completely. Clean, fast and professional."</div><div class="text-[11px] text-slate-500 mt-1">— Happy Client, Pretoria</div></div></div>
+<a href="#quote" class="block text-center mt-4 bg-[#0A1E3C] text-white py-4 rounded-full font-black text-[12px] reveal">WANT THIS FOR YOUR SPACE? GET FREE QUOTE →</a>
 </div>
 
-<!-- QUOTE FORM -->
 <div id="quote" class="bg-[#F7F9FC] mt-8 rounded-t-[32px] p-8 md:p-12 border-t border-[#0A1E3C]/10 scroll-mt-24 reveal">
-  <div class="md:flex md:gap-10">
-    <div class="md:w-[45%]">
-      <div class="bg-[#7ED321] inline-block px-4 py-1.5 rounded-full text-[#0A1E3C] text-[9px] font-black tracking-[0.2em]">LET'S BUILD SOMETHING GREAT</div>
-      <h2 class="serif font-black text-[30px] md:text-[36px] mt-4 leading-[1.05]">Get Your Free Quote<br>Today</h2>
-      <p class="text-[13px] text-[#5A6D8A] mt-3 leading-relaxed">Residential & Commercial. We reply in 10 mins during working hours. No obligation, no hidden costs.</p>
-      <div class="mt-6 space-y-3 text-[13px] font-semibold">
-        <div class="flex gap-2 items-center"><span class="w-8 h-8 navy rounded-full flex items-center justify-center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" fill="#7ED321"/></svg></span> 062 435 8878 / 069 435 0253</div>
-        <div class="flex gap-2 items-center"><span class="w-8 h-8 navy rounded-full flex items-center justify-center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#7ED321" stroke-width="2"/><path d="M2 7l10 6L22 7" stroke="#7ED321" stroke-width="2"/></svg></span> info@freshfinishcontractors.co.za</div>
-        <div class="flex gap-2 items-center"><span class="w-8 h-8 navy rounded-full flex items-center justify-center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#7ED321" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" stroke="#7ED321" stroke-width="1.5"/></svg></span> www.freshfinishcontractors.co.za</div>
-      </div>
-    </div>
-    <div class="space-y-3 mt-7 md:mt-0 md:w-[55%]">
-      <input id="qName" placeholder="Your Name *" class="w-full bg-white border border-[#0A1E3C]/10 rounded-full px-6 py-4 text-[13px] outline-none">
-      <select id="qService" class="w-full bg-white border border-[#0A1E3C]/10 rounded-full px-6 py-4 text-[13px] outline-none">
-        <option>Painting - Interior / Exterior</option><option>Tiling - Wall & Floor</option><option>Drywall Ceiling</option><option>Drywall Partitions</option><option>Full Renovation</option>
-      </select>
-      <textarea id="qMsg" placeholder="Tell us about your space, size in m²?" class="w-full bg-white border border-[#0A1E3C]/10 rounded-[20px] px-6 py-4 text-[13px] h-[100px] outline-none"></textarea>
-      <button onclick="sendQuote()" class="navy w-full py-4 rounded-full text-white font-black text-[12px] tracking-[0.2em]">SEND ON WHATSAPP →</button>
-      <div class="grid grid-cols-2 gap-3 pt-2">
-        <a href="tel:+27624358878" class="bg-white border border-[#0A1E3C]/10 py-3 rounded-full text-center font-bold text-[11px]">062 435 8878</a>
-        <a href="tel:+27694350253" class="bg-white border border-[#0A1E3C]/10 py-3 rounded-full text-center font-bold text-[11px]">069 435 0253</a>
-      </div>
-    </div>
-  </div>
+<div class="md:flex md:gap-10">
+<div class="md:w-[45%]"><div class="bg-[#7ED321] inline-block px-4 py-1.5 rounded-full text-[#0A1E3C] text-[9px] font-black tracking-[0.2em]">LET'S BUILD SOMETHING GREAT</div><h2 class="serif font-black text-[30px] md:text-[36px] mt-4 leading-[1.05]">Get Your Free Quote<br>Today</h2><p class="text-[13px] text-[#5A6D8A] mt-3 leading-relaxed">Residential & Commercial. We reply in 10 mins during working hours. No obligation, no hidden costs.</p><div class="mt-6 space-y-3 text-[13px] font-semibold"><div>062 435 8878 / 069 435 0253</div><div>info@freshfinishcontractors.co.za</div><div>www.freshfinishcontractors.co.za</div></div></div>
+<div class="space-y-3 mt-7 md:mt-0 md:w-[55%]">
+<input id="qName" placeholder="Your Name *" class="w-full bg-white border border-[#0A1E3C]/10 rounded-full px-6 py-4 text-[13px] outline-none">
+<select id="qService" class="w-full bg-white border border-[#0A1E3C]/10 rounded-full px-6 py-4 text-[13px] outline-none"><option>Painting - Interior / Exterior</option><option>Tiling - Wall & Floor</option><option>Drywall Ceiling</option><option>Drywall Partitions</option><option>Full Renovation</option></select>
+<textarea id="qMsg" placeholder="Tell us about your space, size in m²?" class="w-full bg-white border border-[#0A1E3C]/10 rounded-[20px] px-6 py-4 text-[13px] h-[100px] outline-none"></textarea>
+<button onclick="sendQuote()" class="navy w-full py-4 rounded-full text-white font-black text-[12px] tracking-[0.2em]">SEND ON WHATSAPP →</button>
+<div class="grid grid-cols-2 gap-3 pt-2"><a href="tel:+27624358878" class="bg-white border border-[#0A1E3C]/10 py-3 rounded-full text-center font-bold text-[11px]">062 435 8878</a><a href="tel:+27694350253" class="bg-white border border-[#0A1E3C]/10 py-3 rounded-full text-center font-bold text-[11px]">069 435 0253</a></div>
+</div>
+</div>
 </div>
 <div class="bg-[#0A1E3C] text-center py-5 px-6 text-[9px] tracking-[0.25em] text-white/40">FRESH FINISH CONTRACTORS © 2026 • WE FINISH SPACES. YOU LOVE THEM. • BUILT BY TROY SITE</div>
 
 <script>
-function toggleMenu(){ document.getElementById('mobileMenu').classList.toggle('open'); }
-function sendQuote(){
-  const name=document.getElementById('qName').value||"Client";
-  const service=document.getElementById('qService').value;
-  const msg=document.getElementById('qMsg').value;
-  const text=`Hi Fresh Finish! I'm ${name} from your website. Service needed: ${service}. Details: ${msg}. Please quote me.`;
-  window.open(`https://wa.me/27624358878?text=`+encodeURIComponent(text),'_blank');
-}
-// SLIDE-IN ON SCROLL
-const observer = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); } });
-},{threshold:0.1});
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el=>observer.observe(el));
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function sendQuote(){const n=document.getElementById('qName').value||"Client";const s=document.getElementById('qService').value;const m=document.getElementById('qMsg').value;const t=`Hi Fresh Finish! I'm ${n} from your website. Service needed: ${s}. Details: ${m}. Please quote me.`;window.open(`https://wa.me/27624358878?text=`+encodeURIComponent(t),'_blank')}
+const observer=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible')}})},{threshold:0.1});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
 </body>
 </html>
