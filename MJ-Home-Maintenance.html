@@ -42,6 +42,7 @@ header{background:#FFFFFF;border-bottom:1px solid var(--line);padding:10px 22px;
 .logo-text span{display:block;font-size:9.5px;letter-spacing:3.2px;font-weight:800;color:var(--teal);margin-top:5px}
 .top-nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .nav-btn{padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;color:var(--ink);background:#F1EDE5;border:1px solid var(--line)}
+.nav-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
 .btn-3d{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.2px;border:none;cursor:pointer;transition:.15s}
 .btn-3d:active{transform:translateY(2px);box-shadow:0 2px 6px rgba(0,0,0,.2)!important}
 .btn-blue{background:linear-gradient(180deg,#2E6AA6 0%,#1E4A7A 55%,#163A60 100%);color:#fff;box-shadow:0 8px 0 #122C48,0 14px 24px rgba(30,74,122,.35),inset 0 1px 0 rgba(255,255,255,.35)}
@@ -104,11 +105,13 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 .lightbox img{max-width:95%;max-height:85vh;border-radius:12px;object-fit:contain}
 .lightbox-close{position:absolute;top:18px;right:22px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:22px;font-weight:800;cursor:pointer}
 .lightbox-cap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-weight:700;font-size:15px}
-/* --- NEW FEATURES - SAME THEME --- */
-@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-.wa-float{position:fixed;right:16px;bottom:88px;z-index:90;width:62px;height:62px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(0,0,0,.25);animation:waPulse 2s infinite;text-decoration:none}
-.wa-float span{font-size:32px}
-.wa-label{position:fixed;right:86px;bottom:105px;z-index:90;background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
+/* FIXED FLOATING BUTTONS */
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.wa-float{position:fixed;right:16px;bottom:88px;z-index:90;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(0,0,0,.25);animation:waPulse 2s infinite;text-decoration:none;line-height:0}
+.wa-float svg{width:32px;height:32px;display:block;flex-shrink:0}
+.wa-label{position:fixed;right:84px;bottom:106px;z-index:90;background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
+.home-float{position:fixed;left:16px;bottom:88px;z-index:90;width:56px;height:56px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(30,74,122,.35);text-decoration:none;line-height:0;border:2px solid #fff}
+.home-float svg{width:26px;height:26px;display:block}
 .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
 .mobile-bar a{flex:1;text-align:center;padding:13px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px}
 .faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:12px;overflow:hidden}
@@ -117,18 +120,21 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 .faq-item.open .faq-a{display:block}
 .faq-item.open .faq-q{color:var(--teal)}
 .area-chip{display:inline-block;background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;margin:5px 5px 0 0}
-.back-top{position:fixed;right:18px;bottom:168px;z-index:85;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;font-weight:900;cursor:pointer;display:none;box-shadow:0 8px 20px rgba(0,0,0,.12)}
-@media(max-width:900px){.logo-img{height:68px;max-width:190px}.logo-text b{font-size:19px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:4px}.cards,.gallery,.trust,.foot,.about,.services-grid,.testi-grid{grid-template-columns:1fr}.hero h1{font-size:33px}.hero-btns{flex-direction:column}.btn-3d{width:100%}.mobile-bar{display:flex}body{padding-bottom:68px}.wa-float{bottom:148px}.wa-label{bottom:165px}.back-top{bottom:228px}}
+.back-top{position:fixed;right:18px;bottom:160px;z-index:85;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;font-weight:900;cursor:pointer;display:none;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+@media(max-width:900px){.logo-img{height:68px;max-width:190px}.logo-text b{font-size:19px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:4px}.cards,.gallery,.trust,.foot,.about,.services-grid,.testi-grid{grid-template-columns:1fr}.hero h1{font-size:33px}.hero-btns{flex-direction:column}.btn-3d{width:100%}.mobile-bar{display:flex}body{padding-bottom:68px}.wa-float{bottom:148px}.wa-label{bottom:165px}.home-float{bottom:148px}.back-top{bottom:218px}}
 </style>
 </head>
-<body>
+<body id="top">
 
 <header>
+<a href="#top" style="text-decoration:none;color:inherit">
 <div class="logo-wrap">
 <img src="MJ-logo.jpg" alt="MJ Home Maintenance Logo - Painter in Athlone" class="logo-img" onerror="this.style.display='none'">
 <div class="logo-text"><b>MJ HOME<br>MAINTENANCE</b><span>PAINTING • RENOVATION • REPAIRS</span></div>
 </div>
+</a>
 <nav class="top-nav">
+<a class="nav-btn active" href="#top">🏠 Home</a>
 <a class="nav-btn" href="#services">Services</a>
 <a class="nav-btn" href="#work">Our Work</a>
 <a class="nav-btn" href="#reviews">Reviews</a>
@@ -159,8 +165,6 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <div class="card reveal reveal-delay-2"><div class="card-icon">REPAIR</div><h3>Repairs & Maintenance</h3><p>Cracks, damp, ceilings, doors, plumbing touch-ups and general home repairs — fixed properly, first time.</p></div>
 <div class="card reveal reveal-delay-3"><div class="card-icon">RENO</div><h3>Renovation</h3><p>Bathroom, kitchen and full home renovation. We manage everything so you can enjoy your new space.</p></div>
 </div>
-
-<!-- RUNNING NUMBERS - COUNTS UP FROM 0 -->
 <div class="trust reveal" style="margin-top:22px">
 <div><b><span class="counter" data-target="150">0</span>+</b><span>Projects Completed</span></div>
 <div><b><span class="counter" data-target="120">0</span>+</b><span>Happy Clients</span></div>
@@ -194,7 +198,6 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 </div>
 </section>
 
-<!-- NEW: FAQ -->
 <section class="section reveal" id="faq" style="padding-top:0">
 <span class="eyebrow">Common Questions</span>
 <h2>Questions? We Have Answers.</h2>
@@ -263,21 +266,28 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <footer>
 <div class="foot">
 <div><h3>MJ HOME MAINTENANCE</h3><p>Skilled painters and renovators. Precision and care. We handle everything from start to finish, so you can enjoy your beautiful new space without any stress.</p><p style="margin-top:14px;color:#fff;font-weight:700">Trusted Local Team • High Standard Work</p></div>
-<div><h3>Quick Links</h3><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#quote">Get Free Quote</a><a href="#about">About Us</a><a href="https://wa.me/27733858300">WhatsApp Us</a></div>
+<div><h3>Quick Links</h3><a href="#top">🏠 Home</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#quote">Get Free Quote</a><a href="#about">About Us</a><a href="https://wa.me/27733858300">WhatsApp Us</a></div>
 <div><h3>Contact Us</h3><a href="tel:+27733858300">073 385 8300</a><a href="https://wa.me/27733858300">WhatsApp: 073 385 8300</a><p>Athlone, Cape Town,<br>7760, South Africa<br>Open Now • 7:00 am – 6:00 pm<br>Mon – Sat</p></div>
 </div>
 <div class="bottom">© 2026 MJ Home Maintenance. All Rights Reserved. | <a href="tel:+27733858300">Call: 073 385 8300</a> | Athlone, Cape Town</div>
 </footer>
 
-<!-- BIG FLOATING WHATSAPP BUTTON -->
+<!-- FIXED WHATSAPP BUTTON - PROPER LOGO, NOT EMOJI -->
 <div class="wa-label">Chat on WhatsApp • Online</div>
-<a class="wa-float" href="https://wa.me/27733858300?text=Hi%20MJ%20Home%20Maintenance!%20I%20need%20a%20free%20quote." target="_blank" aria-label="Chat on WhatsApp"><span>💬</span></a>
+<a class="wa-float" href="https://wa.me/27733858300?text=Hi%20MJ%20Home%20Maintenance!%20I%20need%20a%20free%20quote." target="_blank" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 24 24" fill="#ffffff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- FLOATING HOME BUTTON -->
+<a class="home-float" href="#top" aria-label="Go Home">
+<svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 3l9 8h-3v9h-4v-5H10v5H6v-9H3z"/></svg>
+</a>
+
 <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-<!-- STICKY MOBILE BAR - CALL + WHATSAPP ALWAYS VISIBLE -->
 <div class="mobile-bar">
 <a href="tel:+27733858300" style="background:var(--blue);color:#fff">📞 CALL NOW</a>
-<a href="https://wa.me/27733858300" target="_blank" style="background:#25D366;color:#fff">💬 WHATSAPP</a>
+<a href="https://wa.me/27733858300" target="_blank" style="background:#25D366;color:#fff">WHATSAPP</a>
 </div>
 
 <div class="lightbox" id="lightbox">
@@ -324,14 +334,12 @@ document.getElementById('lightbox').classList.add('open');
 });
 });
 document.getElementById('lightbox').addEventListener('click', (e) => { if(e.target.id === 'lightbox'){ closeLightbox(); } });
-// FAQ
 function toggleFaq(btn){
 var item=btn.parentElement;
 var wasOpen=item.classList.contains('open');
 document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-q span').innerText='+'});
 if(!wasOpen){item.classList.add('open');btn.querySelector('span').innerText='−'}
 }
-// RUNNING NUMBERS - COUNT UP FROM 0
 function animateCounter(el){
 var target=+el.getAttribute('data-target');
 var count=0;
@@ -348,7 +356,6 @@ if(entry.isIntersecting){animateCounter(entry.target);counterObserver.unobserve(
 });
 },{threshold:0.5});
 document.querySelectorAll('.counter').forEach(function(c){counterObserver.observe(c)});
-// BACK TO TOP
 window.addEventListener('scroll',function(){
 var b=document.getElementById('backTop');
 b.style.display=window.scrollY>600?'block':'none';
