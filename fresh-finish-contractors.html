@@ -17,7 +17,6 @@ html{scroll-behavior:smooth}
 #mobileMenu{display:none}#mobileMenu.open{display:block}
 #cartDrawer{transform:translateX(100%);transition:.4s}#cartDrawer.open{transform:translateX(0)}
 .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
-.icon-box{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#0A1E3C,#1a3a5f);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 20px rgba(10,30,60,.25)}
 .badge{position:absolute;top:10px;left:10px;font-size:9px;font-weight:900;padding:5px 10px;border-radius:999px;letter-spacing:.1em}
 .filter-btn.active{background:#0A1E3C;color:white}
 .no-scrollbar::-webkit-scrollbar{display:none}
@@ -25,20 +24,17 @@ html{scroll-behavior:smooth}
 </head>
 <body class="max-w-[520px] mx-auto bg-white shadow-2xl md:max-w-[1200px]" id="home">
 
-<!-- TOP BAR -->
 <div class="navy text-white flex justify-between items-center px-4 py-2.5 text-[10px] md:px-10">
-<span class="tracking-[0.15em] font-medium">FREE QUOTE • FREE SITE VISIT • SA WIDE</span>
+<span class="tracking-[0.15em] font-medium">FREE QUOTE • FREE SITE VISIT • PHOENIX, KZN</span>
 <span class="lime-text font-bold hidden sm:block">★ 5.0 RATED | 100+ PROJECTS DONE</span>
 <span class="font-semibold">062 435 8878</span>
 </div>
 
-<!-- HEADER / SHOP HEADER -->
 <header class="px-4 py-3 md:px-10 flex justify-between items-center sticky top-0 bg-white/95 backdrop-blur z-50 border-b border-slate-100 gap-2">
 <a href="#home" class="flex items-center gap-2 shrink-0">
 <img src="fresh finish logo.jpeg" class="w-[48px] h-[48px] object-contain">
 <div class="leading-none hidden sm:block"><div class="serif font-black text-[18px] leading-[0.9]">FRESH<br><span class="text-[#7ED321]">FINISH</span></div><div class="text-[8px] tracking-[0.32em] font-bold mt-1 text-slate-500">CONTRACTORS</div></div>
 </a>
-<!-- SEARCH BAR - SHOP STYLE -->
 <div class="hidden md:flex flex-1 max-w-[400px] bg-[#F7F9FC] rounded-full px-4 py-2.5 items-center gap-2 border border-slate-100">
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#0A1E3C" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="#0A1E3C" stroke-width="2" stroke-linecap="round"/></svg>
 <input oninput="searchShop(this.value)" placeholder="Search painting, tiling, ceiling..." class="bg-transparent outline-none text-[13px] w-full placeholder:text-slate-400">
@@ -66,23 +62,21 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<!-- HERO - SHOP STYLE -->
 <section class="relative bg-[#0A1E3C] rounded-[24px] mx-3 md:mx-6 mt-3 overflow-hidden reveal">
 <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
 <div class="absolute inset-0 bg-gradient-to-r from-[#0A1E3C] via-[#0A1E3C]/80 to-transparent"></div>
 <div class="relative p-7 md:p-12 md:max-w-[650px]">
-<div class="inline-flex items-center gap-2 bg-[#7ED321] text-[#0A1E3C] text-[9px] font-black tracking-[0.2em] px-3 py-1.5 rounded-full mb-4">🔥 MEGA DEAL • FREE QUOTE THIS WEEK</div>
+<div class="inline-flex items-center gap-2 bg-[#7ED321] text-[#0A1E3C] text-[9px] font-black tracking-[0.2em] px-3 py-1.5 rounded-full mb-4">NOW OPEN • PHOENIX, KZN • FREE QUOTE</div>
 <h1 class="serif text-[38px] md:text-[60px] font-black leading-[0.95] text-white">SHOP PRO<br>FINISHES.<br><span class="text-[#7ED321]">WE DELIVER.</span></h1>
 <p class="text-white/80 text-[14px] mt-4 max-w-[420px] leading-relaxed">Pick your service like you shop online. Add to quote, checkout on WhatsApp. We come to you, on time, every time.</p>
 <div class="flex flex-col sm:flex-row gap-3 mt-6">
 <a href="#shop" class="lime text-[#0A1E3C] text-center py-3.5 px-6 rounded-full font-black text-[12px]">SHOP SERVICES →</a>
 <a href="https://wa.me/27624358878?text=Hi%20Fresh%20Finish!%20I%20need%20a%20quote" class="bg-white text-[#0A1E3C] py-3.5 px-6 rounded-full font-black text-[12px] text-center">WHATSAPP US</a>
 </div>
-<div class="flex gap-4 mt-5 text-white/70 text-[11px] font-semibold"><span>✓ Free Delivery of Quote</span><span>✓ Pay After Inspection</span><span>✓ Warranty Included</span></div>
+<div class="flex gap-4 mt-5 text-white/70 text-[11px] font-semibold"><span>✓ Free Site Visit</span><span>✓ Free Quote</span><span>✓ Warranty Included</span></div>
 </div>
 </section>
 
-<!-- CATEGORY PILLS -->
 <div class="px-4 md:px-10 mt-5 flex gap-2 overflow-x-auto no-scrollbar">
 <button onclick="filterShop('all',this)" class="filter-btn active whitespace-nowrap bg-[#F7F9FC] border px-4 py-2 rounded-full text-[12px] font-bold">All Services</button>
 <button onclick="filterShop('painting',this)" class="filter-btn whitespace-nowrap bg-[#F7F9FC] border px-4 py-2 rounded-full text-[12px] font-bold">Painting</button>
@@ -92,52 +86,44 @@ html{scroll-behavior:smooth}
 <button onclick="filterShop('reno',this)" class="filter-btn whitespace-nowrap bg-[#F7F9FC] border px-4 py-2 rounded-full text-[12px] font-bold">Renovation</button>
 </div>
 
-<!-- SHOP GRID -->
 <div id="shop" class="px-4 md:px-10 mt-5 scroll-mt-28">
-<div class="flex justify-between items-end"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">SHOP OUR SERVICES</div><h2 class="serif font-black text-[24px]">Best Sellers</h2></div><span class="text-[11px] text-slate-500 font-medium">6 products • In stock • SA Wide</span></div>
+<div class="flex justify-between items-end"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">SHOP OUR SERVICES</div><h2 class="serif font-black text-[24px]">Best Sellers</h2></div><span class="text-[11px] text-slate-500 font-medium">6 services • Available • Phoenix, KZN</span></div>
 
 <div id="shopGrid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 mt-4">
 
-<!-- PRODUCT 1 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="painting" data-name="interior painting">
 <div class="relative"><span class="badge bg-[#7ED321] text-[#0A1E3C]">BEST SELLER</span><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (124)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Interior Painting - Full House</div><div class="text-[11px] text-slate-500 mt-1">Walls, ceilings, prep + 2 coats. Premium paint.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">R45<span class="text-[11px] text-slate-400 font-medium"> /m²</span></span><span class="text-[11px] line-through text-slate-400">R65</span><span class="lime text-[10px] font-black px-2 py-0.5 rounded-full">SAVE 30%</span></div><button onclick="addToCart('Interior Painting',45,'/m²')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Interior Painting - Full House</div><div class="text-[11px] text-slate-500 mt-1">Walls, ceilings, prep + 2 coats. Premium paint.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Interior Painting')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
 
-<!-- PRODUCT 2 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="tiling" data-name="tiling wall floor">
 <div class="relative"><span class="badge bg-[#0A1E3C] text-white">POPULAR</span><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (98)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">TILING</div><div class="font-black text-[14px] mt-1 leading-tight">Tiling - Wall & Floor</div><div class="text-[11px] text-slate-500 mt-1">Bathroom, kitchen, floors. Clean grout finish.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">R120<span class="text-[11px] text-slate-400 font-medium"> /m²</span></span><span class="text-[11px] line-through text-slate-400">R150</span></div><button onclick="addToCart('Tiling - Wall & Floor',120,'/m²')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">TILING</div><div class="font-black text-[14px] mt-1 leading-tight">Tiling - Wall & Floor</div><div class="text-[11px] text-slate-500 mt-1">Bathroom, kitchen, floors. Clean grout finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Tiling - Wall & Floor')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
 
-<!-- PRODUCT 3 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="ceiling" data-name="drywall ceiling">
 <div class="relative"><span class="badge bg-white text-[#0A1E3C] shadow">NEW</span><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 4.9 (76)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">CEILING</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Ceiling - Modern</div><div class="text-[11px] text-slate-500 mt-1">Smooth, sleek, with LED-ready design.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">R180<span class="text-[11px] text-slate-400 font-medium"> /m²</span></span></div><button onclick="addToCart('Drywall Ceiling',180,'/m²')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">CEILING</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Ceiling - Modern</div><div class="text-[11px] text-slate-500 mt-1">Smooth, sleek, with LED-ready design.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Drywall Ceiling')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
 
-<!-- PRODUCT 4 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="partition" data-name="drywall partitions office">
 <div class="relative"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (64)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PARTITIONS</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Partitions - Office / Home</div><div class="text-[11px] text-slate-500 mt-1">Split rooms, offices. Sound-proof option.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">R250<span class="text-[11px] text-slate-400 font-medium"> /m²</span></span></div><button onclick="addToCart('Drywall Partitions',250,'/m²')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PARTITIONS</div><div class="font-black text-[14px] mt-1 leading-tight">Drywall Partitions - Office / Home</div><div class="text-[11px] text-slate-500 mt-1">Split rooms, offices. Sound-proof option.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Drywall Partitions')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
 
-<!-- PRODUCT 5 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="painting" data-name="exterior painting waterproof">
 <div class="relative"><span class="badge bg-[#7ED321] text-[#0A1E3C]">HOT DEAL</span><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 4.9 (112)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Exterior Painting + Waterproof</div><div class="text-[11px] text-slate-500 mt-1">Weather-proof, 5-year guarantee.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">R55<span class="text-[11px] text-slate-400 font-medium"> /m²</span></span><span class="text-[11px] line-through text-slate-400">R75</span></div><button onclick="addToCart('Exterior Painting',55,'/m²')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">PAINTING</div><div class="font-black text-[14px] mt-1 leading-tight">Exterior Painting + Waterproof</div><div class="text-[11px] text-slate-500 mt-1">Weather-proof, long-lasting finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Exterior Painting')" class="w-full mt-3 navy text-white py-3 rounded-full font-black text-[11px] tracking-wide">ADD TO QUOTE +</button></div>
 </div>
 
-<!-- PRODUCT 6 -->
 <div class="shop-item card bg-white rounded-[20px] overflow-hidden border border-slate-100 reveal" data-cat="reno" data-name="full renovation package">
 <div class="relative"><span class="badge bg-[#0A1E3C] text-white">FULL PACKAGE</span><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="h-[140px] md:h-[180px] w-full object-cover"><span class="absolute bottom-2 right-2 bg-white px-2 py-1 rounded-full text-[10px] font-black shadow">★ 5.0 (89)</span></div>
-<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">RENOVATION</div><div class="font-black text-[14px] mt-1 leading-tight">Full Renovation Package</div><div class="text-[11px] text-slate-500 mt-1">Paint + Tile + Ceiling. Save more, one team.</div><div class="flex items-center gap-2 mt-3"><span class="serif font-black text-[18px]">CUSTOM</span><span class="lime text-[10px] font-black px-2 py-0.5 rounded-full">SAVE 20%</span></div><button onclick="addToCart('Full Renovation Package',0,'custom')" class="w-full mt-3 lime text-[#0A1E3C] py-3 rounded-full font-black text-[11px] tracking-wide">GET PACKAGE DEAL →</button></div>
+<div class="p-4"><div class="text-[10px] tracking-widest text-slate-400 font-bold">RENOVATION</div><div class="font-black text-[14px] mt-1 leading-tight">Full Renovation Package</div><div class="text-[11px] text-slate-500 mt-1">Paint + Tile + Ceiling. One team, one finish.</div><div class="text-[11px] font-bold text-[#0A1E3C] mt-3">✓ In Stock &nbsp;•&nbsp; Free Quote</div><button onclick="addToCart('Full Renovation Package')" class="w-full mt-3 lime text-[#0A1E3C] py-3 rounded-full font-black text-[11px] tracking-wide">GET PACKAGE DEAL →</button></div>
 </div>
 
 </div>
 </div>
 
-<!-- WHY US -->
 <div id="why" class="navy mx-3 md:mx-6 rounded-[24px] mt-6 p-7 md:p-10 reveal">
 <div class="text-center"><div class="lime-text text-[10px] tracking-[0.3em] font-black">WHY SHOP WITH US?</div><h2 class="serif text-white font-black text-[22px] md:text-[28px] mt-2">Built On Quality. Finished With Pride.</h2></div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8 text-center md:text-left">
@@ -148,7 +134,6 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<!-- PROJECTS -->
 <div id="projects" class="px-4 md:px-10 mt-8">
 <div class="flex justify-between items-end reveal"><div><div class="lime-text text-[10px] font-black tracking-[0.25em]">OUR WORK</div><h2 class="serif font-black text-[24px] mt-1">Recent Projects</h2></div><a href="#shop" class="text-[11px] bg-[#0A1E3C] text-white px-3 py-1.5 rounded-full font-bold">SHOP THIS LOOK →</a></div>
 <div class="grid grid-cols-3 gap-2 mt-4">
@@ -159,10 +144,9 @@ html{scroll-behavior:smooth}
 <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" class="h-28 md:h-48 w-full object-cover rounded-[14px] reveal">
 <img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800&q=80" class="h-28 md:h-48 w-full object-cover rounded-[14px] reveal">
 </div>
-<div class="bg-[#F7F9FC] rounded-[18px] p-5 mt-4 flex gap-3 reveal"><div class="lime-text font-black text-[20px]">★★★★★</div><div><div class="text-[13px] font-bold">"They transformed our house completely. Clean, fast and professional."</div><div class="text-[11px] text-slate-500 mt-1">— Happy Client, Pretoria • Verified Buyer</div></div></div>
+<div class="bg-[#F7F9FC] rounded-[18px] p-5 mt-4 flex gap-3 reveal"><div class="lime-text font-black text-[20px]">★★★★★</div><div><div class="text-[13px] font-bold">"They transformed our house completely. Clean, fast and professional."</div><div class="text-[11px] text-slate-500 mt-1">— Happy Client, Phoenix • Verified</div></div></div>
 </div>
 
-<!-- QUOTE -->
 <div id="quote" class="bg-[#F7F9FC] mt-8 rounded-t-[32px] p-7 md:p-12 reveal">
 <div class="md:flex md:gap-10">
 <div class="md:w-[45%]"><div class="bg-[#7ED321] inline-block px-4 py-1.5 rounded-full text-[#0A1E3C] text-[9px] font-black tracking-[0.2em]">CHECKOUT • FAST & EASY</div><h2 class="serif font-black text-[30px] mt-4 leading-[1.05]">Get Your Free Quote<br>Today</h2><p class="text-[13px] text-[#5A6D8A] mt-3">We reply in 10 mins during working hours. No obligation, no hidden costs.</p><div class="mt-5 space-y-2 text-[13px] font-semibold"><div>062 435 8878 / 069 435 0253</div><div>info@freshfinishcontractors.co.za</div><div>www.freshfinishcontractors.co.za</div></div></div>
@@ -176,13 +160,12 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<!-- PROPER FOOTER -->
 <footer class="bg-[#0A1E3C] text-white px-6 md:px-10 pt-10 pb-6">
 <div class="grid md:grid-cols-4 gap-8">
 <div><div class="flex items-center gap-2"><img src="fresh finish logo.jpeg" class="w-[44px] h-[44px] object-contain bg-white rounded-[10px] p-1"><div class="serif font-black text-[16px] leading-[0.9]">FRESH<br><span class="text-[#7ED321]">FINISH</span></div></div><p class="text-white/60 text-[12px] mt-4 leading-relaxed">We finish spaces. You love them. Painting, tiling, drywall ceilings & partitions for homes & businesses across South Africa.</p><div class="flex gap-2 mt-4"><span class="bg-white/10 w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-black">f</span><span class="bg-white/10 w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-black">◎</span><span class="bg-white/10 w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-black">in</span><span class="bg-white/10 w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-black">▶</span></div></div>
 <div><h3 class="serif font-black text-[13px] tracking-wide">SHOP</h3><div class="grid gap-2.5 mt-4 text-[12px] text-white/70"><a href="#shop">Interior Painting</a><a href="#shop">Exterior Painting</a><a href="#shop">Tiling - Wall & Floor</a><a href="#shop">Drywall Ceiling</a><a href="#shop">Drywall Partitions</a><a href="#shop">Full Renovation</a></div></div>
 <div><h3 class="serif font-black text-[13px] tracking-wide">COMPANY</h3><div class="grid gap-2.5 mt-4 text-[12px] text-white/70"><a href="#home">Home</a><a href="#shop">Shop Services</a><a href="#projects">Projects</a><a href="#why">Why Us</a><a href="#quote">Get Free Quote</a></div></div>
-<div><h3 class="serif font-black text-[13px] tracking-wide">CONTACT</h3><div class="grid gap-3 mt-4 text-[12px] text-white/70"><div>📍 Mamelodi, Pretoria<br>Gauteng, South Africa</div><div>📞 062 435 8878<br>069 435 0253</div><div>✉️ info@freshfinishcontractors.co.za</div><div>🕒 Mon - Sat: 07:00 - 18:00<br>Sun: Closed</div></div></div>
+<div><h3 class="serif font-black text-[13px] tracking-wide">CONTACT</h3><div class="grid gap-3 mt-4 text-[12px] text-white/70"><div>Phoenix, KwaZulu-Natal<br>South Africa</div><div>062 435 8878<br>069 435 0253</div><div>info@freshfinishcontractors.co.za</div><div>Mon - Sat: 07:00 - 16:00<br>Sun: Closed</div></div></div>
 </div>
 <div class="border-t border-white/10 mt-8 pt-5 flex flex-col md:flex-row justify-between gap-2 text-[11px] text-white/40">
 <span>© 2026 Fresh Finish Contractors. All rights reserved.</span>
@@ -191,34 +174,32 @@ html{scroll-behavior:smooth}
 <div class="text-center mt-3"><span class="lime text-[#0A1E3C] text-[10px] font-black px-3 py-1.5 rounded-full">WE FINISH SPACES. YOU LOVE THEM.</span></div>
 </footer>
 
-<!-- CART DRAWER -->
 <div id="cartOverlay" onclick="toggleCart()" class="fixed inset-0 bg-black/50 z-[60] hidden"></div>
 <div id="cartDrawer" class="fixed top-0 right-0 h-full w-[92%] max-w-[380px] bg-white z-[70] shadow-2xl flex flex-col">
 <div class="flex justify-between items-center p-5 border-b"><h3 class="serif font-black text-[16px]">Your Quote Cart (<span id="cartCount2">0</span>)</h3><button onclick="toggleCart()" class="w-8 h-8 bg-slate-100 rounded-full font-black">×</button></div>
 <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-3"><p class="text-slate-400 text-[13px] text-center py-10">Your cart is empty.<br>Add a service to get started.</p></div>
-<div class="p-5 border-t bg-[#F7F9FC]"><div class="flex justify-between text-[13px] font-bold"><span>Estimated Total</span><span id="cartTotal">R0</span></div><p class="text-[11px] text-slate-500 mt-1">Final price confirmed after free site visit. No hidden costs.</p><button onclick="checkoutCart()" class="w-full mt-3 lime text-[#0A1E3C] py-4 rounded-full font-black text-[12px]">CHECKOUT ON WHATSAPP →</button><button onclick="clearCart()" class="w-full mt-2 text-[11px] text-slate-500 underline">Clear cart</button></div>
+<div class="p-5 border-t bg-[#F7F9FC]"><p class="text-[11px] text-slate-500">Final quote confirmed after free site visit. No hidden costs.</p><button onclick="checkoutCart()" class="w-full mt-3 lime text-[#0A1E3C] py-4 rounded-full font-black text-[12px]">CHECKOUT ON WHATSAPP →</button><button onclick="clearCart()" class="w-full mt-2 text-[11px] text-slate-500 underline">Clear cart</button></div>
 </div>
 
 <script>
 let cart=[];
 function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
 function toggleCart(){document.getElementById('cartDrawer').classList.toggle('open');document.getElementById('cartOverlay').classList.toggle('hidden')}
-function addToCart(name,price,unit){cart.push({name,price,unit});updateCart();toggleCart()}
+function addToCart(name){cart.push({name});updateCart();toggleCart()}
 function updateCart(){
 document.getElementById('cartCount').innerText=cart.length;
 document.getElementById('cartCount2').innerText=cart.length;
-let total=0;let html='';
-cart.forEach((item,i)=>{total+=item.price;html+=`<div class="flex justify-between items-center bg-[#F7F9FC] p-3 rounded-[14px]"><div><div class="font-bold text-[13px]">${item.name}</div><div class="text-[11px] text-slate-500">${item.price==0?'Custom Quote':'R'+item.price+' '+item.unit}</div></div><button onclick="removeItem(${i})" class="text-red-500 font-black px-2">×</button></div>`});
+let html='';
+cart.forEach((item,i)=>{html+=`<div class="flex justify-between items-center bg-[#F7F9FC] p-3 rounded-[14px]"><div><div class="font-bold text-[13px]">${item.name}</div><div class="text-[11px] text-slate-500">Free Quote • Phoenix, KZN</div></div><button onclick="removeItem(${i})" class="text-red-500 font-black px-2">×</button></div>`});
 if(cart.length==0) html='<p class="text-slate-400 text-[13px] text-center py-10">Your cart is empty.<br>Add a service to get started.</p>';
 document.getElementById('cartItems').innerHTML=html;
-document.getElementById('cartTotal').innerText='R'+total+(total==0?' (Custom)':'')+'*';
 }
 function removeItem(i){cart.splice(i,1);updateCart()}
 function clearCart(){cart=[];updateCart()}
 function checkoutCart(){
 if(cart.length==0){alert('Add a service first!');return}
 let msg='Hi Fresh Finish! I want to order:\n';
-cart.forEach(c=>{msg+=`- ${c.name} (R${c.price} ${c.unit})\n`});
+cart.forEach(c=>{msg+=`- ${c.name}\n`});
 msg+='Please send me my free quote.';
 window.open('https://wa.me/27624358878?text='+encodeURIComponent(msg),'_blank');
 }
