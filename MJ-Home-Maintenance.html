@@ -22,13 +22,7 @@
   "name": "MJ Home Maintenance",
   "description": "Painting, renovation, paving and repairs in Athlone, Cape Town.",
   "telephone": "+27733858300",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Athlone",
-    "addressRegion": "Cape Town",
-    "postalCode": "7760",
-    "addressCountry": "ZA"
-  },
+  "address": { "@type": "PostalAddress", "addressLocality": "Athlone", "addressRegion": "Cape Town", "postalCode": "7760", "addressCountry": "ZA" },
   "openingHours": "Mo-Sa 07:00-18:00",
   "priceRange": "R",
   "areaServed": "Athlone, Crawford, Rylands, Cape Town"
@@ -110,10 +104,25 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 .lightbox img{max-width:95%;max-height:85vh;border-radius:12px;object-fit:contain}
 .lightbox-close{position:absolute;top:18px;right:22px;background:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:22px;font-weight:800;cursor:pointer}
 .lightbox-cap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-weight:700;font-size:15px}
-@media(max-width:900px){.logo-img{height:68px;max-width:190px}.logo-text b{font-size:19px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:4px}.cards,.gallery,.trust,.foot,.about,.services-grid,.testi-grid{grid-template-columns:1fr}.hero h1{font-size:33px}.hero-btns{flex-direction:column}.btn-3d{width:100%}}
+/* --- NEW FEATURES - SAME THEME --- */
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.wa-float{position:fixed;right:16px;bottom:88px;z-index:90;width:62px;height:62px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(0,0,0,.25);animation:waPulse 2s infinite;text-decoration:none}
+.wa-float span{font-size:32px}
+.wa-label{position:fixed;right:86px;bottom:105px;z-index:90;background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.12);white-space:nowrap}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.mobile-bar a{flex:1;text-align:center;padding:13px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-family:'Inter',Arial,sans-serif;font-size:15px;font-weight:800;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--ink)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--muted);font-size:14.5px}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q{color:var(--teal)}
+.area-chip{display:inline-block;background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;margin:5px 5px 0 0}
+.back-top{position:fixed;right:18px;bottom:168px;z-index:85;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;font-weight:900;cursor:pointer;display:none;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+@media(max-width:900px){.logo-img{height:68px;max-width:190px}.logo-text b{font-size:19px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:4px}.cards,.gallery,.trust,.foot,.about,.services-grid,.testi-grid{grid-template-columns:1fr}.hero h1{font-size:33px}.hero-btns{flex-direction:column}.btn-3d{width:100%}.mobile-bar{display:flex}body{padding-bottom:68px}.wa-float{bottom:148px}.wa-label{bottom:165px}.back-top{bottom:228px}}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo-wrap">
 <img src="MJ-logo.jpg" alt="MJ Home Maintenance Logo - Painter in Athlone" class="logo-img" onerror="this.style.display='none'">
@@ -123,11 +132,13 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <a class="nav-btn" href="#services">Services</a>
 <a class="nav-btn" href="#work">Our Work</a>
 <a class="nav-btn" href="#reviews">Reviews</a>
+<a class="nav-btn" href="#faq">FAQ</a>
 <a class="nav-btn" href="#quote">Get Quote</a>
 <a class="nav-btn" href="#about">About Us</a>
 <a class="nav-btn" href="tel:+27733858300" style="background:var(--blue);color:#fff;border:none">Call Now</a>
 </nav>
 </header>
+
 <section class="hero">
 <span class="hero-badge">ATHLONE • CAPE TOWN • FREE QUOTE</span>
 <h1>Your Home, Maintained Perfectly. <em>With Precision & Care.</em></h1>
@@ -138,6 +149,7 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 </div>
 <p class="hero-meta">Athlone, Cape Town, 7760 • Open 7:00 am – 6:00 pm • Trusted Local Team</p>
 </section>
+
 <section class="section reveal" id="services">
 <span class="eyebrow">What We Do</span>
 <h2>Complete Home Maintenance.<br>No Stress For You.</h2>
@@ -147,8 +159,16 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <div class="card reveal reveal-delay-2"><div class="card-icon">REPAIR</div><h3>Repairs & Maintenance</h3><p>Cracks, damp, ceilings, doors, plumbing touch-ups and general home repairs — fixed properly, first time.</p></div>
 <div class="card reveal reveal-delay-3"><div class="card-icon">RENO</div><h3>Renovation</h3><p>Bathroom, kitchen and full home renovation. We manage everything so you can enjoy your new space.</p></div>
 </div>
-<div class="trust reveal" style="margin-top:22px"><div><b>100%</b><span>Precision & Care</span></div><div><b>Free</b><span>Quote, No Obligation</span></div><div><b>7am – 6pm</b><span>Open Daily</span></div><div><b>Start to Finish</b><span>We Handle Everything</span></div></div>
+
+<!-- RUNNING NUMBERS - COUNTS UP FROM 0 -->
+<div class="trust reveal" style="margin-top:22px">
+<div><b><span class="counter" data-target="150">0</span>+</b><span>Projects Completed</span></div>
+<div><b><span class="counter" data-target="120">0</span>+</b><span>Happy Clients</span></div>
+<div><b><span class="counter" data-target="100">0</span>%</b><span>Precision & Care</span></div>
+<div><b>Free</b><span>Quote, No Obligation</span></div>
+</div>
 </section>
+
 <section class="section reveal" id="work">
 <span class="eyebrow">Our Work</span>
 <h2>Recent Projects — MJ Home Maintenance</h2>
@@ -162,6 +182,7 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <figure class="reveal reveal-delay-2"><img src="project 6.jpg" alt="Paving and brickwork around walls Cape Town"><figcaption>Project 6 — Paving & Brickwork<span>Neat Work Around Walls & Edges</span></figcaption></figure>
 </div>
 </section>
+
 <section class="section reveal" id="reviews">
 <span class="eyebrow">What Our Clients Say</span>
 <h2>Trusted In Athlone & Around Cape Town</h2>
@@ -172,6 +193,22 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 <div class="testi reveal reveal-delay-3"><div class="stars">★★★★★</div><p>"I called for repairs and a bathroom fix. They came fast, gave a fair quote, and the work is perfect. I will call them again."</p><b>Fatima K.</b><small>Rylands • Repairs & Renovation</small></div>
 </div>
 </section>
+
+<!-- NEW: FAQ -->
+<section class="section reveal" id="faq" style="padding-top:0">
+<span class="eyebrow">Common Questions</span>
+<h2>Questions? We Have Answers.</h2>
+<p class="sub">Tap a question to see the answer. Still unsure? WhatsApp us, we reply fast.</p>
+<div style="margin-top:22px">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much does painting cost? <span>+</span></button><div class="faq-a">It depends on size and condition. Send us photos on WhatsApp and we will give you a free, no-obligation quote. No hidden costs.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you bring your own paint and materials? <span>+</span></button><div class="faq-a">Yes. We bring quality paint and all materials. You can also supply your own paint if you prefer - just tell us in the quote form.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How long will my job take? <span>+</span></button><div class="faq-a">Most rooms take 1-2 days. Full house painting takes 3-5 days. Paving depends on size. We give you a clear timeline before we start.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Which areas do you cover? <span>+</span></button><div class="faq-a">Athlone, Crawford, Rylands, Lansdowne, Gatesville, Belgravia and all surrounding Cape Town areas.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is the quote really free? <span>+</span></button><div class="faq-a">Yes, 100% free. We visit, measure, and quote. You decide - no pressure, no obligation.</div></div>
+</div>
+<div style="margin-top:22px"><span class="area-chip">📍 Athlone</span><span class="area-chip">📍 Crawford</span><span class="area-chip">📍 Rylands</span><span class="area-chip">📍 Lansdowne</span><span class="area-chip">📍 Gatesville</span><span class="area-chip">📍 Belgravia</span><span class="area-chip">📍 Cape Town</span></div>
+</section>
+
 <section class="section reveal" id="quote">
 <span class="eyebrow">Get A Free Quote</span>
 <h2>Request Your Free Quote</h2>
@@ -215,25 +252,40 @@ footer{background:#101A23;color:#AEBBC5;padding:48px 20px 20px}
 </form>
 </div>
 </section>
+
 <section class="section reveal" id="about">
 <div class="about">
 <div><span class="eyebrow">About Us</span><h2>MJ Home Maintenance</h2><p style="color:#5E6B76;margin-top:10px">Whether you are painting, repairing or renovating, our team ensures your work is done perfectly, with precision and care. We handle everything from start to finish, so you can sit back and enjoy your beautiful new space without any stress.</p><p style="margin-top:12px;font-weight:700">Call MJ Home Maintenance to get a free quote today.</p><p style="margin-top:10px;color:#5E6B76">Athlone, Cape Town, 7760, South Africa</p></div>
 <div class="about-box"><p style="font-size:11px;letter-spacing:2.5px;color:#9ED4DD;font-weight:700">CALL US TODAY</p><h3>073 385 8300</h3><p style="font-size:13px;color:#CDE3E8;margin:8px 0 18px">Open Now • 7:00 am – 6:00 pm<br>Athlone, Cape Town</p><a class="btn-3d btn-blue" href="tel:+27733858300" style="width:100%">CALL NOW</a><a class="btn-3d btn-teal" href="https://wa.me/27733858300" target="_blank" style="width:100%;margin-top:14px">WHATSAPP</a></div>
 </div>
 </section>
+
 <footer>
 <div class="foot">
 <div><h3>MJ HOME MAINTENANCE</h3><p>Skilled painters and renovators. Precision and care. We handle everything from start to finish, so you can enjoy your beautiful new space without any stress.</p><p style="margin-top:14px;color:#fff;font-weight:700">Trusted Local Team • High Standard Work</p></div>
-<div><h3>Quick Links</h3><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#quote">Get Free Quote</a><a href="#about">About Us</a><a href="https://wa.me/27733858300">WhatsApp Us</a></div>
+<div><h3>Quick Links</h3><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#quote">Get Free Quote</a><a href="#about">About Us</a><a href="https://wa.me/27733858300">WhatsApp Us</a></div>
 <div><h3>Contact Us</h3><a href="tel:+27733858300">073 385 8300</a><a href="https://wa.me/27733858300">WhatsApp: 073 385 8300</a><p>Athlone, Cape Town,<br>7760, South Africa<br>Open Now • 7:00 am – 6:00 pm<br>Mon – Sat</p></div>
 </div>
 <div class="bottom">© 2026 MJ Home Maintenance. All Rights Reserved. | <a href="tel:+27733858300">Call: 073 385 8300</a> | Athlone, Cape Town</div>
 </footer>
+
+<!-- BIG FLOATING WHATSAPP BUTTON -->
+<div class="wa-label">Chat on WhatsApp • Online</div>
+<a class="wa-float" href="https://wa.me/27733858300?text=Hi%20MJ%20Home%20Maintenance!%20I%20need%20a%20free%20quote." target="_blank" aria-label="Chat on WhatsApp"><span>💬</span></a>
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- STICKY MOBILE BAR - CALL + WHATSAPP ALWAYS VISIBLE -->
+<div class="mobile-bar">
+<a href="tel:+27733858300" style="background:var(--blue);color:#fff">📞 CALL NOW</a>
+<a href="https://wa.me/27733858300" target="_blank" style="background:#25D366;color:#fff">💬 WHATSAPP</a>
+</div>
+
 <div class="lightbox" id="lightbox">
 <button class="lightbox-close" onclick="closeLightbox()">X</button>
 <img id="lightboxImg" src="" alt="Project photo">
 <div class="lightbox-cap" id="lightboxCap"></div>
 </div>
+
 <script>
 function sendQuote(e){
 e.preventDefault();
@@ -258,25 +310,48 @@ msg+="Details: "+details;
 window.open("https://wa.me/27733858300?text="+encodeURIComponent(decodeURIComponent(msg)),"_blank");
 }
 const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){
-      entry.target.classList.add('visible');
-    }
-  });
+entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); } });
 }, { threshold: 0.15 });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 function closeLightbox(){document.getElementById('lightbox').classList.remove('open');}
 document.querySelectorAll('.gallery figure').forEach(fig => {
-  fig.addEventListener('click', () => {
-    var img = fig.querySelector('img');
-    var cap = fig.querySelector('figcaption').innerText;
-    document.getElementById('lightboxImg').src = img.src;
-    document.getElementById('lightboxCap').innerText = cap;
-    document.getElementById('lightbox').classList.add('open');
-  });
+fig.addEventListener('click', () => {
+var img = fig.querySelector('img');
+var cap = fig.querySelector('figcaption').innerText;
+document.getElementById('lightboxImg').src = img.src;
+document.getElementById('lightboxCap').innerText = cap;
+document.getElementById('lightbox').classList.add('open');
 });
-document.getElementById('lightbox').addEventListener('click', (e) => {
-  if(e.target.id === 'lightbox'){ closeLightbox(); }
+});
+document.getElementById('lightbox').addEventListener('click', (e) => { if(e.target.id === 'lightbox'){ closeLightbox(); } });
+// FAQ
+function toggleFaq(btn){
+var item=btn.parentElement;
+var wasOpen=item.classList.contains('open');
+document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-q span').innerText='+'});
+if(!wasOpen){item.classList.add('open');btn.querySelector('span').innerText='−'}
+}
+// RUNNING NUMBERS - COUNT UP FROM 0
+function animateCounter(el){
+var target=+el.getAttribute('data-target');
+var count=0;
+var step=Math.ceil(target/60);
+var timer=setInterval(function(){
+count+=step;
+if(count>=target){count=target;clearInterval(timer)}
+el.innerText=count;
+},25);
+}
+var counterObserver=new IntersectionObserver(function(entries){
+entries.forEach(function(entry){
+if(entry.isIntersecting){animateCounter(entry.target);counterObserver.unobserve(entry.target)}
+});
+},{threshold:0.5});
+document.querySelectorAll('.counter').forEach(function(c){counterObserver.observe(c)});
+// BACK TO TOP
+window.addEventListener('scroll',function(){
+var b=document.getElementById('backTop');
+b.style.display=window.scrollY>600?'block':'none';
 });
 </script>
 </body>
